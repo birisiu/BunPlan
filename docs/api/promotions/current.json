@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T15:26:50.591774+00:00",
+  "generated_at": "2026-11-29T15:28:20.838143+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-11-28T15:26:50.591774+00:00",
+      "checked_at": "2026-11-29T15:28:20.838143+00:00",
       "products": [
         {
           "id": "lidl-11030101",
@@ -923,7 +923,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-11-28T15:26:50.591774+00:00",
+      "checked_at": "2026-11-29T15:28:20.838143+00:00",
       "products": [
         {
           "id": "kaufland-9572d41682e7b90147ed",
@@ -933,7 +933,7 @@
           "category": "Alimente de bază",
           "price_ron": 5.99,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20995504_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-11-25",
           "valid_to": "2026-12-01",
@@ -1293,7 +1293,7 @@
           "category": "Băuturi",
           "price_ron": 3.69,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20854365_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-11-25",
           "valid_to": "2026-12-01",
@@ -1311,7 +1311,7 @@
           "category": "Băuturi",
           "price_ron": 4.49,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20679083_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-11-25",
           "valid_to": "2026-12-01",
@@ -1797,7 +1797,7 @@
           "category": "Carne, mezeluri",
           "price_ron": 31.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00088524_P",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/2804390000000_RO_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-11-25",
           "valid_to": "2026-12-01",
@@ -2643,7 +2643,7 @@
           "category": "Dulciuri, snackuri",
           "price_ron": 6.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5941000032187_RO_P",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20711503_P-1",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-11-25",
           "valid_to": "2026-12-01",
@@ -2715,7 +2715,7 @@
           "category": "Dulciuri, snackuri",
           "price_ron": 9.49,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4063367101250_RO_P",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/02800630_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-11-25",
           "valid_to": "2026-12-01",
