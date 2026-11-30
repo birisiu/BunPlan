@@ -120,6 +120,7 @@ lidl-813cd1101509853eca,Cămara noastră Branza de vaci cu smantana 6%,1kg,Branz
 lidl-fa3636848ee9d688cd,Cămara noastră Cascaval Bradet afumat,300g,Branzeturi,12.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-af7e056b96ca2c0177,Cămara noastră Cascaval Penteleu,300g,Branzeturi,14.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-81ae2fd7fceff1c0a5,Cămara noastră Telemea de Vaca Extra Cremoasa,400g,Branzeturi,17.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-88a6b22e73053f139d,Cămara noastră Telemea rasa vaca/oaie,200g,Branzeturi,9.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-db6982208e6f8631e6,Chene d' Argent Branza cu mucegai,200g,Branzeturi,9.15,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-499962f2ee139333db,Chene d' Argent Branza de capra,200g,Branzeturi,16.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-0c31e23b2219aff677,Deluxe Burrata,125g,Branzeturi,11.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -253,7 +254,6 @@ lidl-a7d7db7e614eeb5aa0,"- Cotlet de porc fara os, feliat",400g,Carne si peste,1
 lidl-b9b4ea754c641ec5cb,"- Cotlet porc fara os, feliat",per kg,Carne si peste,31.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-bf428631b2a595b0d8,- Creveti prefierti 40/60,200g,Carne si peste,9.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-1fc9ce57daec4a5c6a,- Cuburi din pulpa de porc,600g,Carne si peste,16.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-8322eb7f9d117b95e0,- Ficat de pui,500g,Carne si peste,8.19,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-7a64298ecdadd379ac,- Ficat de pui (hranit porumb),500g,Carne si peste,12.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-350f40008bfea6b7a5,- File de somon cu piele 4x125g,500g,Carne si peste,62.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-f6be9cad14f8bd8c57,- Fleica de porc,per kg,Carne si peste,24.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -266,6 +266,7 @@ lidl-a505c929ebf1e9563d,- Mici porc-vita,1kg,Carne si peste,19.29,RON,Lidl,,unkn
 lidl-c7299894dc6afe43b4,- Mici vita-porc,1kg,Carne si peste,24.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-6e043213e577dd8cd4,- Mukawa Sushi Set,326g,Carne si peste,26.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-1196fd0a1d7e43b87c,- Muschiulet de porc,per kg,Carne si peste,39.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-8c5a4a1c651103fa1b,- Muschiulet din piept de curcan,per kg,Carne si peste,69.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-76b9e07d88aa3374ba,- Muschiulet din piept de pui,per kg,Carne si peste,29.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-0243f8634c4422e209,- Muschiulet din piept de pui fara an,per kg,Carne si peste,32.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-ac3b64ff54f847ef75,- Muschiulet piept pui (hr. cu por.),per kg,Carne si peste,35.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -292,25 +293,24 @@ lidl-aeb1db4212ea2a546a,- Pulpe de pui intregi,per kg,Carne si peste,11.5,RON,Li
 lidl-ec48e08388c7a3bf3f,"- Pulpe de pui intregi, hr. cu porumb",per kg,Carne si peste,19.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-22187465f15108b72c,- Pulpe de pui supe. dez. f. antibiot,per kg,Carne si peste,30.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-1c31380df0c52ae3d5,- Pulpe inf. pui hr. cu porumb,per kg,Carne si peste,21.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-1079ecce3328de23d6,- Pulpe inferioare curcan,per kg,Carne si peste,20.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-9b12d63d42e6811e0e,- Pulpe inferioare de pui,600g,Carne si peste,8.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e2149fdd1fc8cc9211,- Pulpe pui dez. cu piele hr cu porum,per kg,Carne si peste,33.5,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-77653661d1574e1033,- Pulpe pui superioare,700g,Carne si peste,11.59,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-c6d8c6c75f4695c33b,- Pulpe pui superioare dezosate,650g,Carne si peste,16.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-4d94c5c5868363d010,- Pulpe sup. dez. de pui(hr. porumb),per kg,Carne si peste,32.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-96fe4a2782037fbbb5,- Pulpe superioare pui hr. cu porumb,per kg,Carne si peste,20.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-19cc1e07326fbffac1,- Rata proaspata eviscerata,per kg,Carne si peste,24.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-978cf2eb798ce79325,- Scaricica de porc natur/marinata,per kg,Carne si peste,35.5,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-919d8f85e6c5549ced,- Snitel proaspat din piept de curcan,280g,Carne si peste,14.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-56afa1978cf93f556d,- Spata de porc fara os,per kg,Carne si peste,18.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e12c577825e53f93a7,"- Spinari, spate si gaturi de pui",per kg,Carne si peste,4.85,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-7465eaebc20f1748e8,"- Spinari, Spate si gaturi fara antib",per kg,Carne si peste,7.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-92cce424dfd56c8b07,"- Spinari, spate,gaturi de pui_porumb",per kg,Carne si peste,10.5,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-0303e0621796c26814,- Vrabioara manzat (Sirloin Steak),per kg,Carne si peste,116.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-778d470bbd728555f4,Cămara noastră Salata cu icre de stiuca Tulcea IGP,100g,Carne si peste,16.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-4ad5c6f62d0f423ac5,Cămara noastră Sorici/Urechi porc parlit,150g,Carne si peste,10.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-ab00ef7746d8a96ec3,Carnati de porc subtiri,500g,Carne si peste,14.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-1e65606003ecc4ff38,chef select Cheeseburger vita,320g,Carne si peste,11.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-eda7e747c03cb347ae,FRESH FISH TODAY Biban de mare eviscerat,per kg,Carne si peste,41.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-8e92fa54d81581fff5,FRESH FISH TODAY Dorada proaspata eviscerata,per kg,Carne si peste,57.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-d93b148e961a9e2d1f,FRESH FISH TODAY Pastrav curcubeu proaspat eviscerat,per kg,Carne si peste,42.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-2abb245475b2f6c122,Grillmeister File de somon cu condiment SK5,250g,Carne si peste,32.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-a8034d22807c9afde0,La Provincia Pui Vegetarian,per kg,Carne si peste,30.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-efaa45c54a1d042b83,Mici mangalita-vita,500g,Carne si peste,22.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -318,7 +318,6 @@ lidl-6031ac3aba49628e9d,My Sushi Prestige Mix,227g,Carne si peste,22.99,RON,Lidl
 lidl-fb25199bf7e61ad2f0,My Sushi Sushi Maki Snack,185g,Carne si peste,14.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-de009de9a446449435,"Nautica File somon norvegian,afumat la cald",125g,Carne si peste,19.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-cfc5f94176617545b4,Nautica Hering marinat cu leg. ATG 500g,900g,Carne si peste,15.29,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-b936a016ae42bda522,Nautica Macrou afumat fara cap,per kg,Carne si peste,69.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-b300de66079fa192c3,Nautica Somon afumat la rece,200g,Carne si peste,25.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e0b1502e74be1064a9,Pikok Carne de porc cu ciolan,300g,Carne si peste,10.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-41ef314a3cbba47ad4,"RZEŹNIK Burta de vita, fasii",500g,Carne si peste,12.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -361,7 +360,7 @@ lidl-56c046d4c66d4c7b5f,Crownfield Scoici de ciocolata,500g,Cereale,8.39,RON,Lid
 lidl-b634951daf482478f2,Crownfield Terci de ovaz cu cioco. instant,65g,Cereale,2.55,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-43dd9385728da25498,Deluxe Paste trefilate sortate IGP,500g,Cereale,6.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-b5acaa5e396ac48f0c,Deluxe Tagliatelle diverse sortimente,500g,Cereale,12.89,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-1e686063746b9152de,Dr. Oetker Drojdie,7g,Cereale,1.19,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-1e686063746b9152de,Dr. Oetker Drojdie,7g,Cereale,1.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-08e97f73000b076a55,Golden Sun Orez Basmati,1kg,Cereale,11.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-17af6a4080144274a6,Italiamo Risotto,175g,Cereale,9.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-c9a33798ddbadc401d,Naturiva Chia,250g,Cereale,12.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -376,7 +375,7 @@ lidl-ed26ece2808ed4dfac,- MSC Batoane de peste,450g,Congelate,9.99,RON,Lidl,,unk
 lidl-53ecfe31cb29ece671,- Nuggets din piept de pui,1kg,Congelate,33.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-4c588e1385444f53a3,- Visine congelate,400g,Congelate,12.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-a6583de3f64c4f7f3d,Cămara noastră Afine de cultura,500g,Congelate,17.29,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-9d30c6f73c0c70c834,Cămara noastră Amestec ciorba vacuta,450g,Congelate,3.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-9d30c6f73c0c70c834,Cămara noastră Amestec ciorba vacuta,450g,Congelate,4.29,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-87528a0df1cb754b41,chef select Aluat Foietaj,800g,Congelate,8.09,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-0ce0da4cf1f7815313,chef select Baghete congelate sort.,2x175g,Congelate,7.59,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-f076a039d7e5d1fbd2,chef select Foietaj pentru placinta,400g,Congelate,3.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -933,7 +932,6 @@ lidl-3b3ed0c01cc48502f7,Bon Gelati Inghetata cu caramel sarat,1000ml,Inghetata,1
 lidl-d17721b6702fc6d68b,Bon Gelati Inghetata cu nuci,1000ml,Inghetata,15.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-600c4fce7c920e3634,Bon Gelati Inghetata fistic,1000ml,Inghetata,15.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-74f17098295c59ced5,Bon Gelati Inghetata pe baza de apa,6x110ml,Inghetata,12.39,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-dd4e6d5624f70e3263,Bon Gelati Inghetata pe baza de apa Ice tea,6x110ml,Inghetata,12.39,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-f2a537ba089125354d,Bon Gelati Inghetata sandwich sort.,8x90ml,Inghetata,12.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-768cf381a093f13e15,Bon Gelati Inghetata sort.,900ml,Inghetata,15.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-17fb179113ace78f9f,Bon Gelati Inghetata vanilie,1000ml,Inghetata,14.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -1341,6 +1339,7 @@ lidl-784ea5ed2c8ad2beb4,Baroni Sunca presata,1kg,Mezeluri,22.65,RON,Lidl,,unknow
 lidl-b19b2fa37e7d9444e2,Cămara noastră Carnati macelaresti,per kg,Mezeluri,37.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-4fc3853c0181b61f48,Cămara noastră Carnati picanti cu carne de oaie,per kg,Mezeluri,65.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-cc807ddc369750264f,Cămara noastră Ceafa-cotlet taranesc sort.3,per kg,Mezeluri,52.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-c2c9266f964412d102,Cămara noastră Ciolan de porc dezosat si afumat,per kg,Mezeluri,38.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-64c0174ca9e325b3de,"Cămara noastră Jambon crud-uscat, feliat",125g,Mezeluri,8.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-76e36a1c5655ee6164,Cămara noastră Kaiser taranesc,per kg,Mezeluri,44.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-468f9540587f786ff0,Cămara noastră Lebar taranesc in membrana de vita,per kg,Mezeluri,36.9,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -1499,11 +1498,11 @@ lidl-43d8ad82836db24cc9,Unilever Delikat Bors Magic leg. ciorba6962,65g,Mirodeni
 lidl-0a7922382f94b0c1c0,Unilever Delikat Legume,400G,Mirodenii si condimente,12.39,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-3fc6a0c88d7b076284,- 10 Oua L Sol,10buc,Oua,14.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-7246d32737fcd8a9b3,- 10 Oua M Sol,10buc,Oua,10.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-2ae8aa42ebfe9cac05,- 20 Oua S Sol,20buc,Oua,18.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-fa1ca6f2e31e53afb1,- 24 Oua de prepelita,24buc,Oua,8.09,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-6fb6c3cc4c2a0a3ac9,- 30 Oua M Sol,30buc,Oua,23.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-78be842f279bb70e65,- 6 Oua XL de la gaini cresc. la sol,6buc,Oua,9.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-b1cac1f656426d0a62,- Bagheta cu usturoi,165g,Paine si patiserie,3.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-920d3a5708a3748439,- Bagheta frantuzeasca,300g,Paine si patiserie,1.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-920d3a5708a3748439,- Bagheta frantuzeasca,300g,Paine si patiserie,2.19,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e75c70875b67624ba7,- Burek grecesc cu spanac si branza,90g,Paine si patiserie,1.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-7d9700d681fccb5671,- Chifla,55g,Paine si patiserie,0.35,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-d7193b5c3b607408fe,- Chifla Kaiser,60g,Paine si patiserie,0.39,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -1544,6 +1543,7 @@ lidl-7b07c6138a57d825f8,- Sandwich Toast cu unt,500g,Paine si patiserie,5.99,RON
 lidl-99f22ebbb51d33dfd9,- Vel Pitar Paine Domneasca feliata,1kg,Paine si patiserie,10.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-f58460249847d0ba7a,Bagel,220g,Paine si patiserie,9.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-dae8e5c105075afb16,Bagheta rustica cu maia,300g,Paine si patiserie,3.69,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-323a8f45f4e3d79b29,"Cămara noastră Paine cu cartofi, batuta de coaja",1-kg,Paine si patiserie,8.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e3cf67bdb7741998e6,Certossa Painici prajite,600g,Paine si patiserie,12.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-9e6631e641b50ab907,Chifla rustica cu maia si seminte,80g,Paine si patiserie,1.39,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-77444e24cc9f704ac8,Chifle Ciabatta Cristal,160g,Paine si patiserie,7.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -1611,7 +1611,7 @@ lidl-987778dae373a67bff,Tastino Paine feliata integr.multicereale,600g,Paine si 
 lidl-646825952fcb09d2b8,Tastino Paine multiseminte,700g,Paine si patiserie,7.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-909ad45d39074e8c45,Tastino Paine neagra cu maia 20%,700g,Paine si patiserie,6.69,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e658a521dddad7eeb2,Tastino Paine neagra rotunda feliata,500g,Paine si patiserie,3.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
-lidl-f753161437e41395af,Tastino Salam de biscuiti,150g,Paine si patiserie,2.59,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-f753161437e41395af,Tastino Salam de biscuiti,150g,Paine si patiserie,2.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-9629bbb468d1084f8f,Tastino Sandwich Toast,375g,Paine si patiserie,5.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e3d9a3d6d853765b96,Tastino Toast clasic,600g,Paine si patiserie,3.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-c1375e6e0b36a8f917,Tastino Toast integral,600g,Paine si patiserie,3.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
@@ -1759,6 +1759,7 @@ lidl-563fd833cd76b9f436,Crownfield Fulgi de ovaz bio,500g,Produse de baza,5.99,R
 lidl-907e3c555834d72748,Dr. Oetker Zahar vanilinat,4x8g,Produse de baza,1.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-a8559511d0a95a0109,Golden Sun Orez bio sort.,500g,Produse de baza,6.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-ac9d79a362013c2d5d,Golden Sun Orez bob lung prefiert,1kg,Produse de baza,6.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
+lidl-62b15d170c344da016,Golden Sun Orez bob mediu,1kg,Produse de baza,6.49,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-e2db9f07d230eaeabe,Golden Sun Orez bob rotund,1kg,Produse de baza,5.89,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-35a2d454959f222a4f,Golden Sun Orez prefiert in punga de gatit,4x100g,Produse de baza,3.79,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
 lidl-f56acdc16ee85cacc4,Kania Sare de mare iodata,1kg,Produse de baza,1.99,RON,Lidl,,unknown,https://www.lidl.ro/explore/assets/webPriceData/ro/preturiZilniceLidl.xlsb,False
