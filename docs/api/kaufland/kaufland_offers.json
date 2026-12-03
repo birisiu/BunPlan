@@ -1,7 +1,7 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-02T07:17:28+00:00",
+    "checked_at": "2026-12-03T12:04:26+00:00",
     "product_count": 159,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
@@ -19,7 +19,7 @@
       "category": "Alimente de bază",
       "price_ron": 1.89,
       "currency": "RON",
-      "image_url": null,
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/03901067_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-02",
       "valid_to": "2026-12-08",
@@ -27,23 +27,6 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261202000000.03901067.RO.3400.0000060111"
-    },
-    {
-      "id": "kaufland-45ce033e5f7dc5d920f3",
-      "store": "Kaufland",
-      "name": "",
-      "size": "250 g",
-      "category": "Alimente de bază",
-      "price_ron": 3.99,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5941119000404_RO_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261202000000.01600000.RO.3400.0000060111"
     },
     {
       "id": "kaufland-7cb1d5be133112883e3f",
@@ -265,6 +248,23 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261202000000.20813096.RO.3400.0000060111"
+    },
+    {
+      "id": "kaufland-45ce033e5f7dc5d920f3",
+      "store": "Kaufland",
+      "name": "Linco Apetit Grăsime tartinabilă\n20% grăsime 250 g",
+      "size": "250 g",
+      "category": "Alimente de bază",
+      "price_ron": 3.99,
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5941119000404_RO_P",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
+      "valid_from": "2026-12-02",
+      "valid_to": "2026-12-08",
+      "kind": "ofertă săptămânală",
+      "membership_required": false,
+      "stock_status": "unknown",
+      "original_offer_id": "20261202000000.01600000.RO.3400.0000060111"
     },
     {
       "id": "kaufland-26811ae5e372589a4124",
@@ -743,7 +743,7 @@
       "original_offer_id": "20261202000000.00100267.RO.3400.0000060111"
     },
     {
-      "id": "kaufland-a22ad4385825f433c9cc",
+      "id": "kaufland-f464e7d91f231af82686",
       "store": "Kaufland",
       "name": "Cârnaţi de iarnă",
       "size": "kg",
@@ -757,7 +757,7 @@
       "kind": "ofertă săptămânală",
       "membership_required": false,
       "stock_status": "unknown",
-      "original_offer_id": "20261202000000.00043215.RO.3400.0000060728"
+      "original_offer_id": "20261202000000.00043215.RO.3400.0000060111"
     },
     {
       "id": "kaufland-373b9dbc994e439d9273",
@@ -1168,23 +1168,6 @@
       "original_offer_id": "20261202000000.00133372.RO.3400.0000060111"
     },
     {
-      "id": "kaufland-4a6e296240f0140b7da0",
-      "store": "Kaufland",
-      "name": "",
-      "size": "200 g",
-      "category": "Delicatese, congelate",
-      "price_ron": 17.79,
-      "currency": "RON",
-      "image_url": null,
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261202000000.00132287.RO.3400.0000060792"
-    },
-    {
       "id": "kaufland-c0390d7c55fa3e9f2a16",
       "store": "Kaufland",
       "name": "Aivia Înlocuitor vegan\npentru mini parizer",
@@ -1311,7 +1294,7 @@
       "category": "Delicatese, congelate",
       "price_ron": 10.49,
       "currency": "RON",
-      "image_url": null,
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00115308_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-02",
       "valid_to": "2026-12-08",
@@ -1319,6 +1302,23 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261202000000.00115308.RO.3400.0000060111"
+    },
+    {
+      "id": "kaufland-4a6e296240f0140b7da0",
+      "store": "Kaufland",
+      "name": "Filgud Icre vegetale\ndin boabe de amarant 200 g",
+      "size": "200 g",
+      "category": "Delicatese, congelate",
+      "price_ron": 17.79,
+      "currency": "RON",
+      "image_url": null,
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
+      "valid_from": "2026-12-02",
+      "valid_to": "2026-12-08",
+      "kind": "ofertă săptămânală",
+      "membership_required": false,
+      "stock_status": "unknown",
+      "original_offer_id": "20261202000000.00132287.RO.3400.0000060792"
     },
     {
       "id": "kaufland-de03a47c2a70973e8e94",
@@ -2664,12 +2664,12 @@
       "original_offer_id": "20261202000000.09700518.RO.3400.0000061034"
     },
     {
-      "id": "kaufland-dce64314acf43d9a9e2b",
+      "id": "kaufland-73da5d983cb6d3db9bb0",
       "store": "Kaufland",
       "name": "Roşii cherry calitatea I\ncaserolă 500 g",
       "size": "caserolă 500g",
       "category": "Legume, fructe, flori",
-      "price_ron": 8.49,
+      "price_ron": 7.99,
       "currency": "RON",
       "image_url": "https://kaufland.media.schwarz/is/image/schwarz/6424424000097_RO_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
@@ -2678,7 +2678,7 @@
       "kind": "ofertă săptămânală",
       "membership_required": false,
       "stock_status": "unknown",
-      "original_offer_id": "20261202000000.09700951.RO.3400.0000061031"
+      "original_offer_id": "20261202000000.09700951.RO.3400.0000060111"
     },
     {
       "id": "kaufland-f218daa6b98e353b61e9",
