@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:03:04.445953+00:00",
+  "generated_at": "2026-12-04T14:43:05.765534+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-03T07:03:04.445953+00:00",
+      "checked_at": "2026-12-04T14:43:05.765534+00:00",
       "products": [
         {
           "id": "lidl-11573488",
@@ -69,7 +69,7 @@
           "id": "lidl-11150989",
           "store": "Lidl",
           "name": "Mere roșii",
-          "price_ron": 3.29,
+          "price_ron": 3.19,
           "currency": "RON",
           "size": "per kg",
           "image_url": "https://www.lidl.ro/assets/gcp0e7fe0a79d1a44b18d8bc2bc1eac572e.png",
@@ -195,7 +195,7 @@
           "image_url": "https://www.lidl.ro/assets/gcpf279d66ab4dd4e9c884b65b28e882deb.png",
           "source_url": "https://www.lidl.ro/p/brad-natural-de-craciun-maxi-nordmann/p11254457",
           "valid_from": "2026-11-30",
-          "valid_to": "2026-12-06",
+          "valid_to": "2026-12-13",
           "membership_required": false,
           "kind": "Ofertă în magazin",
           "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
@@ -593,12 +593,12 @@
         {
           "id": "lidl-11265861",
           "store": "Lidl",
-          "name": "Cașcaval rotund",
+          "name": "Pilos Cașcaval rotund",
           "price_ron": 9.99,
           "currency": "RON",
           "size": "300 g",
           "image_url": "https://www.lidl.ro/assets/gcp647abf9ab9ca4105a84ab98da8e41ed8.png",
-          "source_url": "https://www.lidl.ro/p/cascaval-rotund/p11265861",
+          "source_url": "https://www.lidl.ro/p/pilos-cascaval-rotund/p11265861",
           "valid_from": "2026-11-30",
           "valid_to": "2026-12-06",
           "membership_required": false,
@@ -923,7 +923,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-03T07:03:04.445953+00:00",
+      "checked_at": "2026-12-04T14:43:05.765534+00:00",
       "products": [
         {
           "id": "kaufland-00e7c895fd04035cfe09",
@@ -2157,7 +2157,7 @@
           "category": "Delicatese, congelate",
           "price_ron": 7.99,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20949935_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-02",
           "valid_to": "2026-12-08",
@@ -2240,24 +2240,6 @@
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
-          "id": "kaufland-63f1151db192a79cf944",
-          "store": "Kaufland",
-          "name": "Edenia Amestec Mexican\n1kg+330g",
-          "size": "1kg+330g",
-          "category": "Delicatese, congelate",
-          "price_ron": 18.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20970803_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-02",
-          "valid_to": "2026-12-08",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261202000000.20970803.RO.3400.0000060111",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
           "id": "kaufland-f235a313334fee5d0279",
           "store": "Kaufland",
           "name": "Edenia Chef pui întreg cu\nceapă și usturoi 1,1 kg",
@@ -2301,7 +2283,7 @@
           "category": "Delicatese, congelate",
           "price_ron": 17.79,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00132287_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-02",
           "valid_to": "2026-12-08",
@@ -3111,7 +3093,7 @@
           "category": "Dulciuri, snackuri",
           "price_ron": 8.49,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20999414_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-02",
           "valid_to": "2026-12-08",
@@ -3543,7 +3525,7 @@
           "category": "Lactate, ouă",
           "price_ron": 13.99,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20830171_P-1",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-02",
           "valid_to": "2026-12-08",
@@ -3615,7 +3597,7 @@
           "category": "Legume, fructe, flori",
           "price_ron": 19.99,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00059250_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-02",
           "valid_to": "2026-12-08",
