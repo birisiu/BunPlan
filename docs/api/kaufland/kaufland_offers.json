@@ -1,8 +1,8 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-04T18:24:17+00:00",
-    "product_count": 158,
+    "checked_at": "2026-12-05T18:26:11+00:00",
+    "product_count": 156,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
     "stock_available": false,
@@ -1100,23 +1100,6 @@
       "original_offer_id": "20261202000000.20826197.RO.3400.0000060110"
     },
     {
-      "id": "kaufland-17ac8e353f2df8977203",
-      "store": "Kaufland",
-      "name": "Pulpă de porc cu os\nîntreagă",
-      "size": "kg",
-      "category": "Carne, mezeluri",
-      "price_ron": 12.99,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/2853000000000_RO_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261202000000.00133290.RO.3400.0000060111"
-    },
-    {
       "id": "kaufland-872fbea9f47fa0562aa7",
       "store": "Kaufland",
       "name": "Sabin Ruladă din piept de porc\n100gr",
@@ -1149,23 +1132,6 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261202000000.00148507.RO.3400.0000060111"
-    },
-    {
-      "id": "kaufland-7fd47a477c29cc9eecba",
-      "store": "Kaufland",
-      "name": "Spată de porc cu os\nkg",
-      "size": "kg",
-      "category": "Carne, mezeluri",
-      "price_ron": 11.99,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00133372_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261202000000.00133372.RO.3400.0000060111"
     },
     {
       "id": "kaufland-c0390d7c55fa3e9f2a16",
@@ -2620,7 +2586,7 @@
       "category": "Legume, fructe, flori",
       "price_ron": 3.49,
       "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/25007657_RO_P",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4300175300575_RO_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-02",
       "valid_to": "2026-12-08",
