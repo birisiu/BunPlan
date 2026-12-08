@@ -1,7 +1,7 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-07T23:19:38+00:00",
+    "checked_at": "2026-12-08T21:35:29+00:00",
     "product_count": 136,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
@@ -11,23 +11,6 @@
     "images_external": true
   },
   "products": [
-    {
-      "id": "kaufland-00e7c895fd04035cfe09",
-      "store": "Kaufland",
-      "name": "",
-      "size": "20 g",
-      "category": "Alimente de bază",
-      "price_ron": 1.89,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/03901067_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261202000000.03901067.RO.3400.0000060111"
-    },
     {
       "id": "kaufland-7cb1d5be133112883e3f",
       "store": "Kaufland",
@@ -78,6 +61,23 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261202000000.03901776.RO.3400.0000060728"
+    },
+    {
+      "id": "kaufland-00e7c895fd04035cfe09",
+      "store": "Kaufland",
+      "name": "Cosmin Condimente pentru cârnaţi\n20 g",
+      "size": "20 g",
+      "category": "Alimente de bază",
+      "price_ron": 1.89,
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/03901067_P",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
+      "valid_from": "2026-12-02",
+      "valid_to": "2026-12-08",
+      "kind": "ofertă săptămânală",
+      "membership_required": false,
+      "stock_status": "unknown",
+      "original_offer_id": "20261202000000.03901067.RO.3400.0000060111"
     },
     {
       "id": "kaufland-732ad9965d690d7f7563",
@@ -2280,7 +2280,7 @@
       "category": "Legume, fructe, flori",
       "price_ron": 7.99,
       "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/6424424000097_RO_P",
+      "image_url": null,
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-02",
       "valid_to": "2026-12-08",

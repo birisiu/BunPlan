@@ -1,10 +1,11 @@
 ﻿id,store,name,size,category,price_ron,currency,image_url,source_url,valid_from,valid_to,kind,membership_required,stock_status,original_offer_id
-kaufland-00e7c895fd04035cfe09,Kaufland,,20 g,Alimente de bază,1.89,RON,https://kaufland.media.schwarz/is/image/schwarz/03901067_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03901067.RO.3400.0000060111
 kaufland-7cb1d5be133112883e3f,Kaufland,Arpis Griş,500 g,Alimente de bază,3.29,RON,https://kaufland.media.schwarz/is/image/schwarz/5941634000057_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03600521.RO.3400.0000060111
 kaufland-edae20b23be985d96731,Kaufland,"Băneasa Mălai
 extra",1 kg,Alimente de bază,3.29,RON,https://kaufland.media.schwarz/is/image/schwarz/5941142001539_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03600031.RO.3400.0000060111
 kaufland-f7fdc5c0d198fa14d459,Kaufland,"CIO Foi de dafin
 5 g",5 g,Alimente de bază,1.59,RON,https://kaufland.media.schwarz/is/image/schwarz/03901776_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03901776.RO.3400.0000060728
+kaufland-00e7c895fd04035cfe09,Kaufland,"Cosmin Condimente pentru cârnaţi
+20 g",20 g,Alimente de bază,1.89,RON,https://kaufland.media.schwarz/is/image/schwarz/03901067_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03901067.RO.3400.0000060111
 kaufland-732ad9965d690d7f7563,Kaufland,Fuchs Boia,100 g,Alimente de bază,8.49,RON,https://kaufland.media.schwarz/is/image/schwarz/5941390004214_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03901121.RO.3400.0000060651
 kaufland-46d93f2cde47a6234cd3,Kaufland,"Galeo Cimbru plic
 10 g",,Alimente de bază,1.69,RON,https://kaufland.media.schwarz/is/image/schwarz/03901214_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.03901214.RO.3400.0000060111
@@ -218,7 +219,7 @@ kaufland-cdeda073462bc0b3b1db,Kaufland,"Lămâi plasă cca. 500 g
 Nerec.consumul cojii",plasă 500g,"Legume, fructe, flori",3.49,RON,https://kaufland.media.schwarz/is/image/schwarz/4300175300575_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.09700108.RO.3400.0000061034
 kaufland-9cbd4c1719d8b27d263a,Kaufland,Mere Red Delicious kg,kg,"Legume, fructe, flori",4.49,RON,https://kaufland.media.schwarz/is/image/schwarz/2838850000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.09700518.RO.3400.0000061034
 kaufland-73da5d983cb6d3db9bb0,Kaufland,"Roşii cherry calitatea I
-caserolă 500 g",caserolă 500g,"Legume, fructe, flori",7.99,RON,https://kaufland.media.schwarz/is/image/schwarz/6424424000097_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.09700951.RO.3400.0000060111
+caserolă 500 g",caserolă 500g,"Legume, fructe, flori",7.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.09700951.RO.3400.0000060111
 kaufland-f218daa6b98e353b61e9,Kaufland,"Usturoi calitatea I
 plasă 225g",plasă 225g,"Legume, fructe, flori",4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5949003401733_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.09700165.RO.3400.0000061034
 kaufland-b22fb345f2059a96c965,Kaufland,Rio Mare Ton,160 g,Pește,14.99,RON,https://kaufland.media.schwarz/is/image/schwarz/8004030044005_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-02,2026-12-08,ofertă săptămânală,False,unknown,20261202000000.01500279.RO.3400.0000060111
