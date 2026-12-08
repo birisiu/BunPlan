@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:06:16.682990+00:00",
+  "generated_at": "2026-12-08T18:11:17.024525+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-07T19:06:16.682990+00:00",
+      "checked_at": "2026-12-08T18:11:17.024525+00:00",
       "products": [
         {
           "id": "lidl-11598508",
@@ -225,7 +225,7 @@
           "image_url": "https://www.lidl.ro/assets/gcp3402f47bf2924b5d89e8b1b09f92357c.png",
           "source_url": "https://www.lidl.ro/p/mini-croissant/p11360162",
           "valid_from": "2026-12-07",
-          "valid_to": "2026-12-13",
+          "valid_to": "2026-12-20",
           "membership_required": false,
           "kind": "Ofertă în magazin",
           "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
@@ -234,7 +234,7 @@
           "id": "lidl-11151055",
           "store": "Lidl",
           "name": "Castraveți Fabio",
-          "price_ron": 2.49,
+          "price_ron": 2.29,
           "currency": "RON",
           "size": "per buc.",
           "image_url": "https://www.lidl.ro/assets/gcp7c5d9adbeeed4af7ba340e784635f4fe.png",
@@ -743,26 +743,8 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-07T19:06:16.682990+00:00",
+      "checked_at": "2026-12-08T18:11:17.024525+00:00",
       "products": [
-        {
-          "id": "kaufland-00e7c895fd04035cfe09",
-          "store": "Kaufland",
-          "name": "",
-          "size": "20 g",
-          "category": "Alimente de bază",
-          "price_ron": 1.89,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/03901067_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-02",
-          "valid_to": "2026-12-08",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261202000000.03901067.RO.3400.0000060111",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
         {
           "id": "kaufland-7cb1d5be133112883e3f",
           "store": "Kaufland",
@@ -815,6 +797,24 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261202000000.03901776.RO.3400.0000060728",
+          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
+        },
+        {
+          "id": "kaufland-00e7c895fd04035cfe09",
+          "store": "Kaufland",
+          "name": "Cosmin Condimente pentru cârnaţi\n20 g",
+          "size": "20 g",
+          "category": "Alimente de bază",
+          "price_ron": 1.89,
+          "currency": "RON",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/03901067_P",
+          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
+          "valid_from": "2026-12-02",
+          "valid_to": "2026-12-08",
+          "kind": "ofertă săptămânală",
+          "membership_required": false,
+          "stock_status": "unknown",
+          "original_offer_id": "20261202000000.03901067.RO.3400.0000060111",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -1664,24 +1664,6 @@
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
-          "id": "kaufland-58b9a8b9db82c1d7116c",
-          "store": "Kaufland",
-          "name": "Fragedo Tacâm de pui pungă\nkg",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 4.19,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20684747_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-02",
-          "valid_to": "2026-12-08",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261202000000.20684747.RO.3400.0000060110",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
           "id": "kaufland-f52c7e6d83c44c191c0c",
           "store": "Kaufland",
           "name": "Gulaş de porc",
@@ -1697,24 +1679,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261202000000.00088535.RO.3400.0000060111",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-3eb3d006e2f458fd3cdc",
-          "store": "Kaufland",
-          "name": "Gustavi Pulpe de pui cu spate\nkg",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 13.89,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20754478_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-02",
-          "valid_to": "2026-12-08",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261202000000.20754478.RO.3400.0000060111",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -1751,24 +1715,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261202000000.20915996.RO.3400.0000060111",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-5782578c5821c62e2d47",
-          "store": "Kaufland",
-          "name": "La Provincia Pui Vegetarian\njumătate pui grill",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 26.29,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00138920_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-02",
-          "valid_to": "2026-12-08",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261202000000.00138920.RO.3400.0000060111",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -1877,24 +1823,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261202000000.20815691.RO.3400.0000061152",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-e2807a9719c16269df58",
-          "store": "Kaufland",
-          "name": "Puiul de odinioară Pulpe sup. dez.\nhrănit cu porumb",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 29.89,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20826197_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-02",
-          "valid_to": "2026-12-08",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261202000000.20826197.RO.3400.0000060110",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -3219,7 +3147,7 @@
           "category": "Legume, fructe, flori",
           "price_ron": 7.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/6424424000097_RO_P",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-02",
           "valid_to": "2026-12-08",
