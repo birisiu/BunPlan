@@ -1,8 +1,8 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-10T00:22:51+00:00",
-    "product_count": 146,
+    "checked_at": "2026-12-11T02:54:48+00:00",
+    "product_count": 144,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
     "stock_available": false,
@@ -437,23 +437,6 @@
       "original_offer_id": "20261209000000.20790675.RO.3400.0000059555"
     },
     {
-      "id": "kaufland-e03698fab0a02e39aa03",
-      "store": "Kaufland",
-      "name": "Dorna Apă min naturală plată\n2 l",
-      "size": "2 l",
-      "category": "Băuturi",
-      "price_ron": 3.69,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20854369_P_20543",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-09",
-      "valid_to": "2026-12-15",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261209000000.20854369.RO.3400.0000059555"
-    },
-    {
       "id": "kaufland-5df2a99a8771f2e13dd2",
       "store": "Kaufland",
       "name": "K-Classic Băutură răcoritoare\nnecarbogazoasă",
@@ -690,23 +673,6 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261209000000.20805852.RO.3400.0000059581"
-    },
-    {
-      "id": "kaufland-e107ce9c8127f5f9e834",
-      "store": "Kaufland",
-      "name": "Kandia Ciocolată\npentru prăjituri",
-      "size": "240 g",
-      "category": "Brutărie Crăciun  09.12.2026 - 15.12.2026",
-      "price_ron": 15.99,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20343671_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-09",
-      "valid_to": "2026-12-15",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261209000000.20343671.RO.3400.0000059504"
     },
     {
       "id": "kaufland-ef8d1fa2ed0fd98ca66c",
@@ -2433,7 +2399,7 @@
       "category": "Legume, fructe, flori",
       "price_ron": 11.99,
       "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/09900066_P",
+      "image_url": null,
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
