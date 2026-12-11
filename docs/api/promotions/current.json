@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:29:59.319785+00:00",
+  "generated_at": "2026-12-11T23:19:51.213575+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-10T22:29:59.319785+00:00",
+      "checked_at": "2026-12-11T23:19:51.213575+00:00",
       "products": [
         {
           "id": "lidl-11598508",
@@ -135,6 +135,21 @@
           "image_url": "https://www.lidl.ro/assets/gcp9e3f54114ec0419b8af61c426aac3c59.png",
           "source_url": "https://www.lidl.ro/p/lamai/p11150799",
           "valid_from": "2026-12-10",
+          "valid_to": "2026-12-13",
+          "membership_required": false,
+          "kind": "Ofertă în magazin",
+          "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
+        },
+        {
+          "id": "lidl-11029883",
+          "store": "Lidl",
+          "name": "Mango",
+          "price_ron": 5.49,
+          "currency": "RON",
+          "size": "per buc.",
+          "image_url": "https://www.lidl.ro/assets/gcp33da608b8252405aa74498343bbe0d99.png",
+          "source_url": "https://www.lidl.ro/p/mango/p11029883",
+          "valid_from": "2026-12-12",
           "valid_to": "2026-12-13",
           "membership_required": false,
           "kind": "Ofertă în magazin",
@@ -1088,7 +1103,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-10T22:29:59.319785+00:00",
+      "checked_at": "2026-12-11T23:19:51.213575+00:00",
       "products": [
         {
           "id": "kaufland-3d62aff8e71e1ad4c278",
@@ -1602,7 +1617,7 @@
           "category": "Brutărie",
           "price_ron": 2.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/8670_RO_P",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20904495_P-1",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-09",
           "valid_to": "2026-12-15",
@@ -3428,42 +3443,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261209000000.00044273.RO.3400.0000061408",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-2e52ad48f2a877b996c3",
-          "store": "Kaufland",
-          "name": "Căpşune caserolă\n250g",
-          "size": "caserolă 250g",
-          "category": "Legume, fructe, flori",
-          "price_ron": 14.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5941771001337_RO_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-09",
-          "valid_to": "2026-12-15",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261209000000.09700167.RO.3400.0000061408",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-476cf5c53cab7b08819d",
-          "store": "Kaufland",
-          "name": "Clementine cu frunze\ncalitatea I",
-          "size": "750g",
-          "category": "Legume, fructe, flori",
-          "price_ron": 9.89,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00135714_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-09",
-          "valid_to": "2026-12-15",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261209000000.00135714.RO.3400.0000059504",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
