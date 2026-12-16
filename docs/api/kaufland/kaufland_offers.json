@@ -1,7 +1,7 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-16T04:33:16+00:00",
+    "checked_at": "2026-12-16T19:39:51+00:00",
     "product_count": 173,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
@@ -952,7 +952,7 @@
       "name": "Peneş Carne de curcan\npentru ciorbă",
       "size": "kg",
       "category": "Carne, mezeluri",
-      "price_ron": 14.49,
+      "price_ron": 13.99,
       "currency": "RON",
       "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20734141_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
@@ -2511,7 +2511,7 @@
       "original_offer_id": "20261216000000.09700029.RO.3400.0000062348"
     },
     {
-      "id": "kaufland-9068977fc9a2fb669c3a",
+      "id": "kaufland-71f55d67f26a9a656ff6",
       "store": "Kaufland",
       "name": "Portocale roze 1,5 kg\nNerec.consumul cojii",
       "size": "1,5 kg",
@@ -2525,7 +2525,7 @@
       "kind": "ofertă săptămânală",
       "membership_required": false,
       "stock_status": "unknown",
-      "original_offer_id": "20261216000000.00152919.RO.3400.0000061927"
+      "original_offer_id": "20261216000000.00152919.RO.3400.0000061654"
     },
     {
       "id": "kaufland-f94dc7d2dbccd471dbfc",
@@ -2671,7 +2671,7 @@
       "category": "Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026",
       "price_ron": 67.9,
       "currency": "RON",
-      "image_url": null,
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21006120_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
@@ -2688,7 +2688,7 @@
       "category": "Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026",
       "price_ron": 59.9,
       "currency": "RON",
-      "image_url": null,
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21005243_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
@@ -2705,7 +2705,7 @@
       "category": "Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026",
       "price_ron": 42.9,
       "currency": "RON",
-      "image_url": null,
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20978092_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
