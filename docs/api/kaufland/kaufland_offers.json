@@ -1,8 +1,8 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-16T19:39:51+00:00",
-    "product_count": 173,
+    "checked_at": "2026-12-17T16:04:33+00:00",
+    "product_count": 171,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
     "stock_available": false,
@@ -1032,23 +1032,6 @@
       "original_offer_id": "20261216000000.00148505.RO.3400.0000061901"
     },
     {
-      "id": "kaufland-49f65946e9752a913127",
-      "store": "Kaufland",
-      "name": "Vreau din România Pulpe de pui inferioare\nkg",
-      "size": "kg",
-      "category": "Carne, mezeluri",
-      "price_ron": 16.39,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00047237_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-16",
-      "valid_to": "2026-12-22",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261216000000.00047237.RO.3400.0000059309"
-    },
-    {
       "id": "kaufland-b4fd4b422b6453fcf6a8",
       "store": "Kaufland",
       "name": "Wein Şuncă de iarnă",
@@ -1753,7 +1736,7 @@
       "category": "Dulciuri, snackuri",
       "price_ron": 5.99,
       "currency": "RON",
-      "image_url": null,
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00142327_P",
       "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
@@ -1897,23 +1880,6 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261216000000.00158678.RO.3400.0000059309"
-    },
-    {
-      "id": "kaufland-861297b4bf9451883a1a",
-      "store": "Kaufland",
-      "name": "K-Classic Mascarpone",
-      "size": "250 g",
-      "category": "Lactate, ouă",
-      "price_ron": 6.99,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00083446_P-1",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-16",
-      "valid_to": "2026-12-22",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261216000000.00020114.RO.3400.0000059309"
     },
     {
       "id": "kaufland-717df5abbfd56a2b76a5",
