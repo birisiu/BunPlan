@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:54:10.159423+00:00",
+  "generated_at": "2026-12-18T12:34:52.701600+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-17T12:54:10.159423+00:00",
+      "checked_at": "2026-12-18T12:34:52.701600+00:00",
       "products": [
         {
           "id": "lidl-12324696",
@@ -531,21 +531,6 @@
           "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
         },
         {
-          "id": "lidl-11029931",
-          "store": "Lidl",
-          "name": "Căpșuni",
-          "price_ron": 11.99,
-          "currency": "RON",
-          "size": "caserolă 250 g",
-          "image_url": "https://www.lidl.ro/assets/gcp56bfe966b7544f7589bd8dd0f66c6098.png",
-          "source_url": "https://www.lidl.ro/p/capsuni/p11029931",
-          "valid_from": "2026-12-14",
-          "valid_to": "2026-12-20",
-          "membership_required": false,
-          "kind": "Ofertă în magazin",
-          "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
-        },
-        {
           "id": "lidl-11493407",
           "store": "Lidl",
           "name": "Cartofi albi",
@@ -968,7 +953,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-17T12:54:10.159423+00:00",
+      "checked_at": "2026-12-18T12:34:52.701600+00:00",
       "products": [
         {
           "id": "kaufland-fbb4f2e73449c5c41dee",
@@ -1176,7 +1161,7 @@
           "category": "Alimente de bază",
           "price_ron": 2.39,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5997010314324_RO_P",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4063367425141_RO_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1194,7 +1179,7 @@
           "category": "Alimente de bază",
           "price_ron": 19.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21006932_P",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1518,7 +1503,7 @@
           "category": "Cafea și ceai",
           "price_ron": 39.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5901211000238_RO_P-1",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1662,7 +1647,7 @@
           "category": "Carne, mezeluri",
           "price_ron": 15.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00144327_P_2-1",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1752,7 +1737,7 @@
           "category": "Carne, mezeluri",
           "price_ron": 19.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/2804360000000_RO_P",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1806,7 +1791,7 @@
           "category": "Carne, mezeluri",
           "price_ron": 12.89,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/5941597003836_RO_P",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -2048,24 +2033,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261216000000.00148505.RO.3400.0000061901",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-49f65946e9752a913127",
-          "store": "Kaufland",
-          "name": "Vreau din România Pulpe de pui inferioare\nkg",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 16.39,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00047237_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.00047237.RO.3400.0000059309",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -2382,7 +2349,7 @@
           "category": "Delicatese, congelate",
           "price_ron": 8.49,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00079581_P",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00079581_P_%282%29",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -2966,24 +2933,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261216000000.00158678.RO.3400.0000059309",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-861297b4bf9451883a1a",
-          "store": "Kaufland",
-          "name": "K-Classic Mascarpone",
-          "size": "250 g",
-          "category": "Lactate, ouă",
-          "price_ron": 6.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00083446_P-1",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.00020114.RO.3400.0000059309",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -3984,7 +3933,7 @@
           "category": "Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026",
           "price_ron": 11.99,
           "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/2805620000000_RO_P",
+          "image_url": null,
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
