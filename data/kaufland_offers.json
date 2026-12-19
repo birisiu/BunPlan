@@ -1,8 +1,8 @@
 {
   "meta": {
     "store": "Kaufland Romania",
-    "checked_at": "2026-12-18T15:57:39+00:00",
-    "product_count": 171,
+    "checked_at": "2026-12-19T15:12:21+00:00",
+    "product_count": 170,
     "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
     "price_scope": "weekly offers for the site's default selected store; not a national price list",
     "stock_available": false,
@@ -486,23 +486,6 @@
       "membership_required": false,
       "stock_status": "unknown",
       "original_offer_id": "20261216000000.20133069.RO.3400.0000061647"
-    },
-    {
-      "id": "kaufland-401ad0b39ea54fe64e9e",
-      "store": "Kaufland",
-      "name": "MORA Babka\ncu ciocolată",
-      "size": "1 kg",
-      "category": "Brutărie",
-      "price_ron": 75.99,
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21003611_P",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-      "valid_from": "2026-12-16",
-      "valid_to": "2026-12-22",
-      "kind": "ofertă săptămânală",
-      "membership_required": false,
-      "stock_status": "unknown",
-      "original_offer_id": "20261216000000.21003611.RO.3400.0000059309"
     },
     {
       "id": "kaufland-f4e2560e880fb38e120a",
