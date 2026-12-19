@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:34:52.701600+00:00",
+  "generated_at": "2026-12-19T11:55:58.095801+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-18T12:34:52.701600+00:00",
+      "checked_at": "2026-12-19T11:55:58.095801+00:00",
       "products": [
         {
           "id": "lidl-12324696",
@@ -135,6 +135,21 @@
           "image_url": "https://www.lidl.ro/assets/gcp9a8cd11ab09f4dbcb967c4fe24f0692e.png",
           "source_url": "https://www.lidl.ro/p/ceapa-galbena/p11029564",
           "valid_from": "2026-12-17",
+          "valid_to": "2026-12-20",
+          "membership_required": false,
+          "kind": "Ofertă în magazin",
+          "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
+        },
+        {
+          "id": "lidl-11150766",
+          "store": "Lidl",
+          "name": "Banane",
+          "price_ron": 4.99,
+          "currency": "RON",
+          "size": "per kg",
+          "image_url": "https://www.lidl.ro/assets/gcpee9b5edda4384d6fba0ac93727dd6b8c.png",
+          "source_url": "https://www.lidl.ro/p/banane/p11150766",
+          "valid_from": "2026-12-19",
           "valid_to": "2026-12-20",
           "membership_required": false,
           "kind": "Ofertă în magazin",
@@ -953,7 +968,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-18T12:34:52.701600+00:00",
+      "checked_at": "2026-12-19T11:55:58.095801+00:00",
       "products": [
         {
           "id": "kaufland-fbb4f2e73449c5c41dee",
@@ -1107,7 +1122,7 @@
           "category": "Alimente de bază",
           "price_ron": 8.79,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4250077903810-P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1457,24 +1472,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261216000000.20133069.RO.3400.0000061647",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-401ad0b39ea54fe64e9e",
-          "store": "Kaufland",
-          "name": "MORA Babka\ncu ciocolată",
-          "size": "1 kg",
-          "category": "Brutărie",
-          "price_ron": 75.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21003611_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.21003611.RO.3400.0000059309",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
