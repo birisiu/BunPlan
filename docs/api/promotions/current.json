@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:59:53.461169+00:00",
+  "generated_at": "2026-12-22T13:53:18.710790+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-21T14:59:53.461169+00:00",
+      "checked_at": "2026-12-22T13:53:18.710790+00:00",
       "products": [
         {
           "id": "lidl-11602192",
@@ -128,12 +128,12 @@
         {
           "id": "lidl-11029474",
           "store": "Lidl",
-          "name": "RYNECZEK LIDLA Ceapă roșie",
+          "name": "Ceapă roșie",
           "price_ron": 2.49,
           "currency": "RON",
           "size": "per kg",
           "image_url": "https://www.lidl.ro/assets/gcpd9367103f16d4f84b7fa0e29d8f92c77.png",
-          "source_url": "https://www.lidl.ro/p/ryneczek-lidla-ceapa-rosie/p11029474",
+          "source_url": "https://www.lidl.ro/p/ceapa-rosie/p11029474",
           "valid_from": "2026-12-21",
           "valid_to": "2026-12-24",
           "membership_required": false,
@@ -698,7 +698,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-21T14:59:53.461169+00:00",
+      "checked_at": "2026-12-22T13:53:18.710790+00:00",
       "products": [
         {
           "id": "kaufland-fbb4f2e73449c5c41dee",
@@ -924,7 +924,7 @@
           "category": "Alimente de bază",
           "price_ron": 19.99,
           "currency": "RON",
-          "image_url": null,
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/21006932_P",
           "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
           "valid_from": "2026-12-16",
           "valid_to": "2026-12-22",
@@ -1295,24 +1295,6 @@
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
-          "id": "kaufland-feedf4e3b008fc044773",
-          "store": "Kaufland",
-          "name": "",
-          "size": "",
-          "category": "Carne, mezeluri",
-          "price_ron": 17.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00050220_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.00050220.RO.3400.0000059309",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
           "id": "kaufland-a2fc415a83764efc18c4",
           "store": "Kaufland",
           "name": "Agricola Salam Sinaia",
@@ -1421,6 +1403,24 @@
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
+          "id": "kaufland-feedf4e3b008fc044773",
+          "store": "Kaufland",
+          "name": "Burtă de vită kg",
+          "size": "",
+          "category": "Carne, mezeluri",
+          "price_ron": 17.99,
+          "currency": "RON",
+          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00050220_P",
+          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
+          "valid_from": "2026-12-16",
+          "valid_to": "2026-12-22",
+          "kind": "ofertă săptămânală",
+          "membership_required": false,
+          "stock_status": "unknown",
+          "original_offer_id": "20261216000000.00050220.RO.3400.0000059309",
+          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
+        },
+        {
           "id": "kaufland-c2da7370709a01c70e25",
           "store": "Kaufland",
           "name": "Caroli Salam Sandviş extra\n100g",
@@ -1436,42 +1436,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261216000000.00039425.RO.3400.0000059563",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-b4675b03f2ab575e3dc8",
-          "store": "Kaufland",
-          "name": "Costiţă de porc afumata, cu os",
-          "size": "100 g",
-          "category": "Carne, mezeluri",
-          "price_ron": 2.39,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00100457_P_cu_ardei",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.00100457.RO.3400.0000059309",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-f3af0df36907e1d64037",
-          "store": "Kaufland",
-          "name": "Cotlet de porc cu os feliat",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 19.99,
-          "currency": "RON",
-          "image_url": null,
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.00088519.RO.3400.0000059309",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -1745,24 +1709,6 @@
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
-          "id": "kaufland-62c40585eb2085b2eb3a",
-          "store": "Kaufland",
-          "name": "Peneş Carne de curcan\npentru ciorbă",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 13.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20734141_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.20734141.RO.3400.0000059309",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
           "id": "kaufland-47b0ba3fd3121f07e17f",
           "store": "Kaufland",
           "name": "Pulpă de porc fără os\nkg",
@@ -1778,24 +1724,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261216000000.00111254.RO.3400.0000062347",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-cfb9a41640b61f3d759c",
-          "store": "Kaufland",
-          "name": "Raţă tânără eviscerată fără organe\nkg",
-          "size": "kg",
-          "category": "Carne, mezeluri",
-          "price_ron": 18.99,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00054411_P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.00054411.RO.3400.0000059309",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         },
         {
@@ -3884,24 +3812,6 @@
           "membership_required": false,
           "stock_status": "unknown",
           "original_offer_id": "20261221000000.20966226.RO.3400.0000059773",
-          "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
-        },
-        {
-          "id": "kaufland-dfb2ebccffa828e94187",
-          "store": "Kaufland",
-          "name": "Somon file porționat",
-          "size": "refrigerat",
-          "category": "Pește",
-          "price_ron": 74.9,
-          "currency": "RON",
-          "image_url": "https://kaufland.media.schwarz/is/image/schwarz/2816090000000_23P",
-          "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html",
-          "valid_from": "2026-12-16",
-          "valid_to": "2026-12-22",
-          "kind": "ofertă săptămânală",
-          "membership_required": false,
-          "stock_status": "unknown",
-          "original_offer_id": "20261216000000.20731730.RO.3400.0000059800",
           "price_scope": "Magazinul implicit al site-ului Kaufland; în limita stocului"
         }
       ]
