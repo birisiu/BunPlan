@@ -1,84 +1,42 @@
 ﻿id,store,name,size,category,price_ron,currency,image_url,source_url,valid_from,valid_to,kind,membership_required,stock_status,original_offer_id
-kaufland-fbb4f2e73449c5c41dee,Kaufland,"Ardealul Pate de porc
-300 g",300 g,Alimente de bază,6.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20752197_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20752197.RO.3400.0000059309
-kaufland-33914919a0e72d6c0490,Kaufland,"Casa Gusto Castraveți în oțet
-6- 9  cm  680 g",680 g,Alimente de bază,7.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20774630_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20774630.RO.3400.0000059309
-kaufland-52873bc2162914496ed7,Kaufland,Copex Ciuperci tăiate,800 g,Alimente de bază,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/8715100007034_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03000396.RO.3400.0000059309
-kaufland-c338ba7564a5757c4d5c,Kaufland,Costa D`Oro Ulei de măsline,500 ml,Alimente de bază,32.99,RON,https://kaufland.media.schwarz/is/image/schwarz/03900470_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03900470.RO.3400.0000059309
-kaufland-ade1b3582cf9fc22ea1e,Kaufland,"Defne Gogoșari
-în oțet 1700ml",1700ml,Alimente de bază,23.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00153257_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00153257.RO.3400.0000059309
-kaufland-d563a3bd962e7640b6ea,Kaufland,"Delikat Bază de mâncare
-gust de legume 200 g",,Alimente de bază,6.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20761672_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20761672.RO.3400.0000059309
-kaufland-89cde4a93fb382492b52,Kaufland,Diamant Zahăr fin,1 kg,Alimente de bază,4.49,RON,https://kaufland.media.schwarz/is/image/schwarz/5949096103026_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00105158.RO.3400.0000059309
-kaufland-2042db81b3d90fc17c17,Kaufland,Diana Untură,500g,Alimente de bază,15.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00089992_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00089992.RO.3400.0000059309
-kaufland-fd7169d5c7040cc63cee,Kaufland,"K-Classic Amestesc asezonare
-Let's BBQ, 85 g",65 g / 75 g / 85 g,Alimente de bază,8.79,RON,https://kaufland.media.schwarz/is/image/schwarz/4250077903810-P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20825775.RO.3400.0000059563
-kaufland-b7402d0f17424a8defab,Kaufland,"K-Classic Ananas bucăți în sirop light
-560 g",560 g,Alimente de bază,6.49,RON,https://kaufland.media.schwarz/is/image/schwarz/4006795361698_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20900340.RO.3400.0000059309
-kaufland-6de918f749d1aad7025b,Kaufland,K-Classic Cremă tartinabilă,400 g,Alimente de bază,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4002309014661_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00085093.RO.3400.0000059309
-kaufland-3c0abc93a20db18e1b0e,Kaufland,K-Classic Roşii pasate,500 g,Alimente de bază,2.39,RON,https://kaufland.media.schwarz/is/image/schwarz/4063367425141_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03001193.RO.3400.0000059309
-kaufland-9bdda6f22d814265df90,Kaufland,Lucas Bites Mix de turtă dulce,,Alimente de bază,19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/21006932_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21006932.RO.3400.0000059309
-kaufland-71c1147b95f9b9479c82,Kaufland,"Mogyi Stafide brune
-200 g",200 g,Alimente de bază,6.59,RON,https://kaufland.media.schwarz/is/image/schwarz/03600040_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03600040.RO.3400.0000059309
-kaufland-a4db1e04409d4d30e7a5,Kaufland,"Olympia Mazăre verde boabe
-680 g",680 g,Alimente de bază,8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/03000434_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03000434.RO.3400.0000059309
-kaufland-a104da4ce9cca7cb8b37,Kaufland,RAFTUL BUNICII Făină albă,1 kg,Alimente de bază,2.59,RON,https://kaufland.media.schwarz/is/image/schwarz/5941442006876_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00131839.RO.3400.0000059309
-kaufland-7ef7d9b89b2497a290c0,Kaufland,"Rama Maestro Grăsime tart.pt copt
-70% grăsime 250 g",250 g,Alimente de bază,4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/8719200255708_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00139840.RO.3400.0000059309
-kaufland-5db19ddc85d8fc128344,Kaufland,"Serano Smochine uscate
-Fără zahăr adăugat, 225 g",225 g,Alimente de bază,24.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20813195_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20813195.RO.3400.0000059309
-kaufland-c7122507e5962a99b8e7,Kaufland,Sultan Bulion 18%,310 g,Alimente de bază,6.69,RON,https://kaufland.media.schwarz/is/image/schwarz/20345119_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20345119.RO.3400.0000059877
-kaufland-5c1bc9ca015aa8bcd603,Kaufland,"True Dates Curmale fără sâmburi
-pastă de fistic",100 g,Alimente de bază,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20901812_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20901812.RO.3400.0000059800
-kaufland-5cd65788d71f31608a23,Kaufland,"WIENER ZUCKER Zahăr pudră doză
-250 g",250 g,Alimente de bază,6.59,RON,https://kaufland.media.schwarz/is/image/schwarz/9012501003832_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00026379.RO.3400.0000059810
-kaufland-b358dfcde1566cad741a,Kaufland,"BILBOR Apă minerală nat plată
-2 l pet",2 l,Băuturi,2.79,RON,https://kaufland.media.schwarz/is/image/schwarz/20721121_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20721121.RO.3400.0000059309
-kaufland-7c775f497d5d91bd8de9,Kaufland,"Bucovina Apă minerală naturală
-1,5 l","1,5 l",Băuturi,3.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20678933_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20678933.RO.3400.0000059309
-kaufland-566d5805439c1b489d41,Kaufland,"Dorna Apă min naturală plată
-0,33 l","0,33 l",Băuturi,2.79,RON,https://kaufland.media.schwarz/is/image/schwarz/20942019_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20942019.RO.3400.0000059563
-kaufland-5ef7e70cebc0fbbfe920,Kaufland,"Naturalis Nectar mere
-1 l",,Băuturi,11.89,RON,https://kaufland.media.schwarz/is/image/schwarz/00148430_P_551-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20324346.RO.3400.0000059873
-kaufland-f98579d7b3c0dcd735ed,Kaufland,"Cozonac cu maia și nucă
-cu glazură roșie, 400 g",400 g,Brutărie,29.99,RON,https://kaufland.media.schwarz/is/image/schwarz/21004900_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21004900.RO.3400.0000059309
-kaufland-09ed9ce7b903a8d53ce6,Kaufland,"Foitaj cu umplutură cu caise
-95 g",95 g,Brutărie,2.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20918075_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20918075.RO.3400.0000059309
-kaufland-12ab4adc949f9e96feb7,Kaufland,"Gogoașă cu cremă și biscuiți
-crocanți Speculoos 58 g",58 g,Brutărie,1.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20133069_P-3,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20133069.RO.3400.0000061647
-kaufland-f4e2560e880fb38e120a,Kaufland,Jacobs Krönung Cafea măcinată,500 g,Cafea și ceai,32.99,RON,https://kaufland.media.schwarz/is/image/schwarz/8711000517604_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.02400211.RO.3400.0000059309
-kaufland-5aa8d695b5531b381c07,Kaufland,"K-GOLD Cafea boabe
-brazilia",500 g,Cafea și ceai,39.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20916298.RO.3400.0000059563
-kaufland-a8d2fb3537fc25249f22,Kaufland,"L'OR Cafea boabe
-Espresso forza",1000 g,Cafea și ceai,129.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20199636_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20199636.RO.3400.0000059309
-kaufland-5c25d5271bc4e07b41b0,Kaufland,La Festa Ciocolată caldă,25 g,Cafea și ceai,0.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5900910000631_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.02400290.RO.3400.0000059309
-kaufland-b28c748ec0fc836fcc86,Kaufland,Nescafé Brasero Cafea instant,100 g / 95 g,Cafea și ceai,19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/7613033573118_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.02403030.RO.3400.0000059309
-kaufland-a2fc415a83764efc18c4,Kaufland,Agricola Salam Sinaia,300 g,"Carne, mezeluri",16.79,RON,https://kaufland.media.schwarz/is/image/schwarz/5941460004601_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00202796.RO.3400.0000061901
-kaufland-ac3100db4940d4f163ad,Kaufland,"Agricola Salam uscat
-vrac",vrac,"Carne, mezeluri",5.49,RON,https://kaufland.media.schwarz/is/image/schwarz/00025261_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00025261.RO.3400.0000059309
-kaufland-98fffbdb39b155d6f87f,Kaufland,"Aldis Cârnați Cabanos
-100gr",100gr,"Carne, mezeluri",3.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20894135_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20894135.RO.3400.0000059309
-kaufland-eb75e466ed41d34801d2,Kaufland,"Aldis Mici vită-porc
-800g",800g,"Carne, mezeluri",15.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00144327.RO.3400.0000059309
-kaufland-9dedf96ed8f2a3a7b577,Kaufland,"Aldis Specialitate Piept de pui
-100gr",100gr,"Carne, mezeluri",5.69,RON,https://kaufland.media.schwarz/is/image/schwarz/2817680000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00128887.RO.3400.0000059563
-kaufland-264e17ee30b65c2032f5,Kaufland,"Artizal Kaiser afumat
-100g",100g,"Carne, mezeluri",39.9,RON,https://kaufland.media.schwarz/is/image/schwarz/20953259_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20953259.RO.3400.0000059309
-kaufland-feedf4e3b008fc044773,Kaufland,Burtă de vită kg,,"Carne, mezeluri",17.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00050220_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00050220.RO.3400.0000059309
-kaufland-c2da7370709a01c70e25,Kaufland,"Caroli Salam Sandviş extra
-100g",100g,"Carne, mezeluri",2.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00039425_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00039425.RO.3400.0000059563
-kaufland-f119bfe23b1ecc628ae3,Kaufland,"Cris-Tim Salam de porc
-300g",300g,"Carne, mezeluri",9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/21005087_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21005087.RO.3400.0000059309
-kaufland-11e54ba06aff6e2b7a49,Kaufland,Durdulan Piept de pui dezosat,kg,"Carne, mezeluri",27.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2807020000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00104692.RO.3400.0000059309
-kaufland-7592c444cacf49c07158,Kaufland,"Fox Crenvurști
-de curcan",280 g,"Carne, mezeluri",12.89,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20348222.RO.3400.0000059877
-kaufland-4e9d5d9d34cc6cc60fd1,Kaufland,"Fox Mușchi file afumat
-100gr",100gr,"Carne, mezeluri",4.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20901141.RO.3400.0000059309
-kaufland-9e22d442b3644ed346f2,Kaufland,"Gustavi Mușchiulet
-din piept de pui",kg,"Carne, mezeluri",27.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20819631_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20819631.RO.3400.0000059309
-kaufland-b27f2ad6733d4e78c5be,Kaufland,"Gustavi Pulpe de pui
-superioare, dezososate",kg,"Carne, mezeluri",22.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2878240000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20758097.RO.3400.0000059309
-kaufland-0eb772aec33e77c7a891,Kaufland,Irish Beef Rasol de vită fără os,kg,"Carne, mezeluri",59.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00076395_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00076395.RO.3400.0000059309
+kaufland-1f99cb4034fdb09bb827,Kaufland,"Agros Suc 8 fructe
+1 l",1 l,Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,9.79,RON,https://kaufland.media.schwarz/is/image/schwarz/00138722_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00138722.RO.3400.0000060024
+kaufland-c44d5d137a6743aba682,Kaufland,"Double Dutch Apă tonică
+diverse sortimente","0,2 l",Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5940541140078_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20678872.RO.3400.0000060024
+kaufland-7f3eeba7d4949820047f,Kaufland,"INK UNUSUAL Băut răcorit carbo cola
+0,275 l","0,275 l",Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20957995_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20957995.RO.3400.0000060040
+kaufland-786093d2c0e354f98083,Kaufland,"Le Tribute apă tonică clasic
+0,2 l","0,2 l",Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,11.79,RON,https://kaufland.media.schwarz/is/image/schwarz/20953314_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20953314.RO.3400.0000060024
+kaufland-815a0fb291179ddbef4b,Kaufland,"Merlin`s Limonadă lămâie
+1,2 l pet","1,2 l",Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,9.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20678754_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20678754.RO.3400.0000060024
+kaufland-189fba035d0fd1273c8c,Kaufland,"Pepsi Băut răcorit carbo vintage
+6*0,33 l","6*0,33 l",Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,24.89,RON,https://kaufland.media.schwarz/is/image/schwarz/20762245_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20762245.RO.3400.0000060041
+kaufland-8926c226f99ceb807c65,Kaufland,"Pepsi Zero Băutură răcoritoare
+6 x 0,33 l",,Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,20.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20927137_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20927137.RO.3400.0000060041
+kaufland-aec4618e1b9f0d183cda,Kaufland,Tymbark Nectar,1 l,Băuturi non-alcoolice Revelion  23.12.2026 - 31.12.2026,13.89,RON,https://kaufland.media.schwarz/is/image/schwarz/02300419_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.02300419.RO.3400.0000060024
+kaufland-42c119f5a3045d0e4e27,Kaufland,"5 TO GO Cafea Colombia
+capsule",55 g,Cafea Revelion  23.12.2026 - 31.12.2026,13.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20730396,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20730396.RO.3400.0000060093
+kaufland-6f22b19be5eaad56c044,Kaufland,"5 To Go Sirop Cafea
+ube și vanilie",250 ml,Cafea Revelion  23.12.2026 - 31.12.2026,19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20958070_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20958070.RO.3400.0000060024
+kaufland-ef3c01b0af779d1fd34c,Kaufland,Amigo Cafea,100 g,Cafea Revelion  23.12.2026 - 31.12.2026,16.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5941623007210_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00039741.RO.3400.0000060024
+kaufland-8d6336741485c1d7c8fb,Kaufland,"Doncafé Cafea decofeinizată
+250 g",,Cafea Revelion  23.12.2026 - 31.12.2026,31.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00034150_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00034150.RO.3400.0000060093
+kaufland-4e76cadf9bbc3f1dcd6e,Kaufland,"Doncafe Crema Profonda
+cafea boabe",profonda / delicato,Cafea Revelion  23.12.2026 - 31.12.2026,99.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20343643_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20343643.RO.3400.0000060024
+kaufland-52bfcfc366ef935b37ad,Kaufland,Jacobs Krönung Cafea boabe,1000 g,Cafea Revelion  23.12.2026 - 31.12.2026,64.99,RON,https://kaufland.media.schwarz/is/image/schwarz/8711000539330_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00076733.RO.3400.0000060024
+kaufland-764447d44f30822266fb,Kaufland,Julius Meinl Cafea boabe,1 kg,Cafea Revelion  23.12.2026 - 31.12.2026,99.99,RON,https://kaufland.media.schwarz/is/image/schwarz/9000403895334_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00077443.RO.3400.0000060024
+kaufland-47c03f4049945427ecdd,Kaufland,Julius Meinl Cafea măcinată,500 g,Cafea Revelion  23.12.2026 - 31.12.2026,46.99,RON,https://kaufland.media.schwarz/is/image/schwarz/9000400007013_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00035692.RO.3400.0000060024
+kaufland-9eac40008e81e72eaa1c,Kaufland,"K-Bio Cafea boabe
+cremă",1 kg,Cafea Revelion  23.12.2026 - 31.12.2026,69.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4006406210438_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20283436.RO.3400.0000060024
+kaufland-91190a332de16ae58cd3,Kaufland,"Klc Cafea măcinată
+Kraftig",500 g,Cafea Revelion  23.12.2026 - 31.12.2026,24.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4067776096251_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20535273.RO.3400.0000060024
+kaufland-bb0f0d9879289496e5c5,Kaufland,"La Festa Băutură instant
+clasic / mocca","15,6 g / pliculeţ",Cafea Revelion  23.12.2026 - 31.12.2026,0.89,RON,https://kaufland.media.schwarz/is/image/schwarz/5941588012236_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.02402980.RO.3400.0000060024
+kaufland-ecd6df46b98599092d84,Kaufland,Nescafe Brasero Cafea instant,200 g,Cafea Revelion  23.12.2026 - 31.12.2026,39.49,RON,https://kaufland.media.schwarz/is/image/schwarz/5941017013001_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.00061449.RO.3400.0000060025
+kaufland-4e5091dfd1633b23ca40,Kaufland,"Segafredo Cafea boabe
+selezione",1 kg,Cafea Revelion  23.12.2026 - 31.12.2026,94.99,RON,https://kaufland.media.schwarz/is/image/schwarz/9001810003701_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20105643.RO.3400.0000060025
+kaufland-f98e2333411c73e29290,Kaufland,"Segafredo Crema Collezione
+cafea boabe",1 Kg,Cafea Revelion  23.12.2026 - 31.12.2026,61.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20733490_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-23,2026-12-31,ofertă săptămânală,False,unknown,20261223000000.20733490.RO.3400.0000060025
 kaufland-d1a907666917c7daa5e3,Kaufland,"K-Gold Edition Carpaccio cu parmeza
 110g",110g,"Carne, mezeluri",18.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20922551_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-21,2026-12-27,ofertă săptămânală,False,unknown,20261221000000.20922551.RO.3400.0000059773
 kaufland-ff0a170cdc97fdccb27e,Kaufland,"K-Gold Edition Pastramă cu piper
@@ -87,205 +45,10 @@ kaufland-20308d56f7acb880dc47,Kaufland,"K-Gold Edition Salam franțuzesc
 400g",,"Carne, mezeluri",20.99,RON,https://kaufland.media.schwarz/is/image/schwarz/3369579315890_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-21,2026-12-27,ofertă săptămânală,False,unknown,20261221000000.20921230.RO.3400.0000059773
 kaufland-df70c1bbf8f9b7249a70,Kaufland,"K-Gold Edition Vitello Tonnato
 110g",110g,"Carne, mezeluri",19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20922536_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-21,2026-12-27,ofertă săptămânală,False,unknown,20261221000000.20922536.RO.3400.0000059773
-kaufland-39d9c242d65024deb37d,Kaufland,"K-Gold Salam cu trufe
-80 g",80 g,"Carne, mezeluri",10.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20921735_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20921735.RO.3400.0000059309
-kaufland-57df521673e040ef59b8,Kaufland,"Matache Măcelaru Șuncă din piept de pui
-150 g",150 g,"Carne, mezeluri",8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00166311_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00166311.RO.3400.0000061902
-kaufland-40b64db2396ef2cdb033,Kaufland,"Meda Crenwurşti cu porc
-100g",100g,"Carne, mezeluri",2.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00036226_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00036226.RO.3400.0000059309
-kaufland-1f46c5e25a999ab004fc,Kaufland,"Meda Şuncă toast
-100 g",100 g,"Carne, mezeluri",5.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00135153_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00135153.RO.3400.0000059309
-kaufland-47b0ba3fd3121f07e17f,Kaufland,"Pulpă de porc fără os
-kg",kg,"Carne, mezeluri",15.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00088529B_P_contrast,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00111254.RO.3400.0000062347
-kaufland-fdb5e09e9a512873bc51,Kaufland,Sabin Pastramă de porc,100 g,"Carne, mezeluri",6.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00148504_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00148504.RO.3400.0000059309
-kaufland-623583b7e138cff0f6e6,Kaufland,Sabin Piept haiducesc feliat,100 g,"Carne, mezeluri",9.49,RON,https://kaufland.media.schwarz/is/image/schwarz/00148505_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00148505.RO.3400.0000061901
-kaufland-b4fd4b422b6453fcf6a8,Kaufland,Wein Şuncă de iarnă,125 g,"Carne, mezeluri",7.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4003419019829_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00095374.RO.3400.0000059309
-kaufland-daee8c35f61405db7696,Kaufland,Alex Star Porumb dulce,340 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00154243_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00154243.RO.3400.0000059877
-kaufland-18622ef10a3b4cd77580,Kaufland,"Balkanica Foi de viță
-680 g",680 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,14.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00157422_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00157422.RO.3400.0000059309
-kaufland-c893b6835ed57206c53a,Kaufland,"Bucegi Pastă vegetală
-clasică",200+100g,Conserve legume & fructe  16.12.2026 - 22.12.2026,6.99,RON,https://kaufland.media.schwarz/is/image/schwarz/21008628_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21008628.RO.3400.0000059309
-kaufland-b438a97c78745acf4543,Kaufland,"Conservfruct Foi de varză murată
-1600 g",,Conserve legume & fructe  16.12.2026 - 22.12.2026,19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00022100_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00022100.RO.3400.0000059309
-kaufland-b4e67cd668d8d67aa347,Kaufland,"Del Monte Cocktail de fructe
-în sirop 420 g",420 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,12.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20636558_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20636558.RO.3400.0000059309
-kaufland-28a255b857d8009a240c,Kaufland,K-Classic Mandarine felii întregi,312 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4300175670746_CZ_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03001311.RO.3400.0000059309
-kaufland-0a2049215a4e139f2ff8,Kaufland,"K-Classic Roșii tocate
-cu plante aromatice 400 g",400 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,2.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5901713022455_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20702803.RO.3400.0000059309
-kaufland-824ad0bb4c3e32dc8071,Kaufland,"Maxims Fasole albă
-extra",800 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20944086_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20944086.RO.3400.0000059877
-kaufland-1e43b93f210f22822b20,Kaufland,Moş Costache Miere,900 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,18.89,RON,https://kaufland.media.schwarz/is/image/schwarz/5941850480404_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00020189.RO.3400.0000059309
-kaufland-92d5d3c898ec07f7e816,Kaufland,Năvodul Plin File macrou,170 g / 180 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00085001_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00085001.RO.3400.0000059309
-kaufland-90baa9d09178876338a6,Kaufland,Olympia Compot de piersici,720 ml,Conserve legume & fructe  16.12.2026 - 22.12.2026,14.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5941466002069_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.03000432.RO.3400.0000059309
-kaufland-e0ef3835c17a3b24b491,Kaufland,"Olympia Suc de roşii
-750 ml",750 ml,Conserve legume & fructe  16.12.2026 - 22.12.2026,12.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5941466014598_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00010585.RO.3400.0000059309
-kaufland-610488650abf5fcde0a9,Kaufland,"Panzani Sos bolognese
-cu carne de vită 400 g",400 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,18.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20740406_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20740406.RO.3400.0000059877
-kaufland-8da47adedfb9f411e53e,Kaufland,Rio Mare Insalatissime,160 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,12.49,RON,https://kaufland.media.schwarz/is/image/schwarz/8004030026018_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.01500275.RO.3400.0000059309
-kaufland-cc585a0c8d0506e20ce9,Kaufland,"Roua Năut boabe
-în saramură",540 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20676988_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20676988.RO.3400.0000059309
-kaufland-c78e20498b2d64306be7,Kaufland,"Velika Ajvar
-300 g",300 g,Conserve legume & fructe  16.12.2026 - 22.12.2026,16.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20227539_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20227539.RO.3400.0000059877
-kaufland-e26f375d28816c8613ec,Kaufland,Ardei umpluţi,100 g,"Delicatese, congelate",8.49,RON,https://kaufland.media.schwarz/is/image/schwarz/00079581_P_%282%29,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00079581.RO.3400.0000059309
-kaufland-d72db4710b675abeba26,Kaufland,"Casa Gusto Borș
-1 l",1 l,"Delicatese, congelate",2.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20774718_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20774718.RO.3400.0000059309
-kaufland-44aeef3695dfa1346a92,Kaufland,"Frescoverde Fasole verde
-1 kg",1 kg,"Delicatese, congelate",11.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20777632_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20777632.RO.3400.0000059309
-kaufland-d203180efaab6c8b87c4,Kaufland,"Fripozo Mini strips
-hot&spicy 400 g",400 g,"Delicatese, congelate",12.99,RON,https://kaufland.media.schwarz/is/image/schwarz/21008197_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21008197.RO.3400.0000059309
-kaufland-fa5d5c7cda6f8e6b523c,Kaufland,K-Classic Cartofi pentru cuptor,1000 g,"Delicatese, congelate",6.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4337185632099_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00018372.RO.3400.0000059309
-kaufland-0ef73ba0770fd28466e8,Kaufland,"K-Gold Amestec de antipasti
-710 g",710 g,"Delicatese, congelate",39.99,RON,https://kaufland.media.schwarz/is/image/schwarz/DE20909843_23P-5907517811271-2,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20909843.RO.3400.0000059564
-kaufland-e71739b36940fbaee356,Kaufland,"K-Gold Cartofi Duchess
-600 g",600 g,"Delicatese, congelate",7.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4003880139798_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20917143.RO.3400.0000059309
-kaufland-467fee3596ada1b90532,Kaufland,Măsline negre Atlas,100 G,"Delicatese, congelate",1.79,RON,https://kaufland.media.schwarz/is/image/schwarz/00153030_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00153030.RO.3400.0000060077
-kaufland-2f2d334a70235b7e04d8,Kaufland,Măsline negre uscate,100 G,"Delicatese, congelate",1.79,RON,https://kaufland.media.schwarz/is/image/schwarz/2801620000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00072693.RO.3400.0000060077
-kaufland-091c86ff13495a0a5c1c,Kaufland,"Măsline verzi colosal
-100 g",100 g,"Delicatese, congelate",1.59,RON,https://kaufland.media.schwarz/is/image/schwarz/20930898_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20930898.RO.3400.0000059309
-kaufland-940927d25bf548d59d73,Kaufland,Negro Icre,100 G,"Delicatese, congelate",8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00042725_P_20_281_29,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00042725.RO.3400.0000059309
-kaufland-14b89dd860be3df4ebd3,Kaufland,Univer Sos maioneză,380 g,"Delicatese, congelate",9.39,RON,https://kaufland.media.schwarz/is/image/schwarz/5997010303984_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.01301252.RO.3400.0000059309
-kaufland-7f684238ca892858d266,Kaufland,7 Days Super Max Croissant cacao,110 g,"Dulciuri, snackuri",4.29,RON,https://kaufland.media.schwarz/is/image/schwarz/20023385_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20023385.RO.3400.0000059309
-kaufland-3fe4fb50b78867d1259c,Kaufland,"Alka Ego Cacao si Ciocolată
-biscuiți umpluți",135 g - 143 g,"Dulciuri, snackuri",4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20769296_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20769296.RO.3400.0000059877
-kaufland-3138e24b1ce59644902a,Kaufland,"Boromir turtă dulce cu nucă
-300 g",,"Dulciuri, snackuri",9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00144114_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00144114.RO.3400.0000059309
-kaufland-048ab4e737137b16310a,Kaufland,"Danette Mars
-115 g",115 g,"Dulciuri, snackuri",3.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20943789_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20943789.RO.3400.0000059309
-kaufland-fd2e2b42b0a90f291faf,Kaufland,"Eugenia Cookie
-80 g",80 g,"Dulciuri, snackuri",4.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20912394_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20912394.RO.3400.0000059877
-kaufland-55c4e3b9c7b8c9c2147b,Kaufland,"Jelibon Jeleuri acrișoare patchkids
-80 g",80 g,"Dulciuri, snackuri",5.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20829333_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20829333.RO.3400.0000059563
 kaufland-977420f907137b2481ba,Kaufland,"K-GOLD DESERT BARISTA CHOCO.
 75G",,"Dulciuri, snackuri",10.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20981698_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-21,2026-12-27,ofertă săptămânală,False,unknown,20261221000000.20981698.RO.3400.0000059773
 kaufland-4439730318658c814ae3,Kaufland,"K-Gold Desert ciocolata
 60g",60g,"Dulciuri, snackuri",7.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5415164002619-P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-21,2026-12-27,ofertă săptămânală,False,unknown,20261221000000.20919993.RO.3400.0000059773
-kaufland-d5564c0de8e54318f130,Kaufland,"Lay's Chipsuri sare
-170 g",170 g,"Dulciuri, snackuri",5.79,RON,https://kaufland.media.schwarz/is/image/schwarz/20712009_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20712009.RO.3400.0000059309
-kaufland-2f7f3b477ba08f5369f8,Kaufland,"MCVITIE'S Rulouri napolitană cu alune
-170 g",170 g,"Dulciuri, snackuri",7.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20843135_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20843135.RO.3400.0000059877
-kaufland-24d41ef8daf6cf2de33b,Kaufland,"Milka Cookies Biscuiţi
-156 g",150 g - 156 g,"Dulciuri, snackuri",9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00061030_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00061030.RO.3400.0000059309
-kaufland-0a20f9d2d8a19da07c95,Kaufland,"Nestle Nesquik baton cereale
-6x25 g",,"Dulciuri, snackuri",8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20862603_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20862603.RO.3400.0000059563
-kaufland-8e5831302caa00257b04,Kaufland,Ritter Sport Ciocolată,100 g,"Dulciuri, snackuri",10.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4000417026002_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.02500262.RO.3400.0000059877
-kaufland-da68761ebc43711e30f4,Kaufland,"Roshen Napolitane
-crema lapte",216 g,"Dulciuri, snackuri",4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00159539_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00159539.RO.3400.0000059309
-kaufland-dc208233de15bb278206,Kaufland,"Werther s Dropsuri fără zahăr
-70 g",70 g,"Dulciuri, snackuri",5.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00142327_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00142327.RO.3400.0000059877
-kaufland-3cad1f931ce20f5e37d9,Kaufland,Albalact Smântână,850 g,"Lactate, ouă",17.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5941355013558_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00087941.RO.3400.0000059309
-kaufland-0741c6979a2030731881,Kaufland,"Bucovina unt
-200 g",200 g,"Lactate, ouă",5.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00170132_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00170132.RO.3400.0000059309
-kaufland-3e3700340b4c1b669574,Kaufland,Covalact de Ţară Sana,900 g,"Lactate, ouă",8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5941173401438_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00403265.RO.3400.0000059309
-kaufland-7cfc92f1832aceda6d94,Kaufland,Covalact Lapte,1 l,"Lactate, ouă",8.19,RON,https://kaufland.media.schwarz/is/image/schwarz/00404223_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00404223.RO.3400.0000058702
-kaufland-4888be19306027b6ed3c,Kaufland,"Delaco Cașcaval desenviș
-45 % grăsime 750 g",45% grăsime,"Lactate, ouă",29.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20719806_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20719806.RO.3400.0000059309
-kaufland-90fba1ce0e99e28f4392,Kaufland,"Five Continents Caşcaval Dobrogea de oaie
-45% grăsime, 100 g",100 g,"Lactate, ouă",6.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2824550000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.01000173.RO.3400.0000059309
-kaufland-8c7ad1dc7d09f4b6ba3f,Kaufland,"Hochland Telemea de vacă
-45% grăsime, 100 g",100 g,"Lactate, ouă",3.79,RON,https://kaufland.media.schwarz/is/image/schwarz/2861000000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00025594.RO.3400.0000059309
-kaufland-41911b8d5e32ae170d99,Kaufland,"K-Classic Brânză  cubulețe
-Butterkäse &Edam, 220 g",220 g,"Lactate, ouă",11.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4337185445187_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00158678.RO.3400.0000059309
-kaufland-717df5abbfd56a2b76a5,Kaufland,"K-Gold Edition Pecorino Romano
-Brânză tare",200 g,"Lactate, ouă",19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/8000407053267_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20937604.RO.3400.0000059309
-kaufland-8b64503d964c52b21320,Kaufland,"Lacto Fresh Cașcaval rucăr de vacă
-40% grăsime, 100 g",100 g,"Lactate, ouă",2.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20813428_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20813428.RO.3400.0000059309
-kaufland-169753edc04a897aee86,Kaufland,"Lacto Tolle Brânză Edam din lapte vacă
-40% grăsime, 100 g",100 g,"Lactate, ouă",2.89,RON,https://kaufland.media.schwarz/is/image/schwarz/20968817_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20968817.RO.3400.0000059309
-kaufland-394559338fc6ba2fc2fd,Kaufland,"LaDorna Smântână frișcă vanilată
-1L",1L,"Lactate, ouă",29.99,RON,https://kaufland.media.schwarz/is/image/schwarz/21007482_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21007482.RO.3400.0000059309
-kaufland-4d774b78f15a4cc67008,Kaufland,"Muller Crema Iaurt biscuiti
-125 g","1,9% grăsime","Lactate, ouă",1.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00074758_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00074758.RO.3400.0000059309
-kaufland-5bcf67d53c51e5ca7791,Kaufland,Napolact Smântână Prima,850 g,"Lactate, ouă",19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5948686005061_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00068863.RO.3400.0000059563
-kaufland-597d386c3debca6ba2ff,Kaufland,Napolact Unt,180 g,"Lactate, ouă",9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5941065012056_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00095382.RO.3400.0000059309
-kaufland-184130fbf963c28048e8,Kaufland,"Ouă proaspete M cofraj
-30 bucăţi",30 bucăţi,"Lactate, ouă",19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/6425639100282_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00600630.RO.3400.0000059309
-kaufland-7df83dd96866fe731815,Kaufland,"Pachet de acasă Telemea de capră şi vacă
-45% grăsime, 100 g",100 g,"Lactate, ouă",3.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2820370000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00051297.RO.3400.0000059309
-kaufland-3a66de50ce50ae8c3670,Kaufland,"Raraul Brânză de vaci
-100 g",100 g,"Lactate, ouă",24.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20899397_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20899397.RO.3400.0000059309
-kaufland-af6f0be44fea2942a223,Kaufland,"Vian Spumă spray pe bază de grăsimi vegetale
-250 ml",,"Lactate, ouă",6.49,RON,https://kaufland.media.schwarz/is/image/schwarz/4003490042334_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00402078.RO.3400.0000059309
-kaufland-7b6fc5166109c5cb4578,Kaufland,"Zuzu Divin Iaurt natural
-300 g",300 g,"Lactate, ouă",4.79,RON,https://kaufland.media.schwarz/is/image/schwarz/20344613_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20344613.RO.3400.0000059309
-kaufland-165bb9ff38f9ebc2679f,Kaufland,"Ananas calitatea I
-buc",buc,"Legume, fructe, flori",9.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700124.RO.3400.0000061654
-kaufland-dabb34cf72c7ea696cac,Kaufland,"Avocado Tropical Calitatea I
-buc",buc,"Legume, fructe, flori",16.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00149178.RO.3400.0000061654
-kaufland-d6ea8368f4fac7b0ac0f,Kaufland,Căpșuni 400g buc,400g,"Legume, fructe, flori",19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4327475116132_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20809552.RO.3400.0000059309
-kaufland-8c3b56bededcc3aefccf,Kaufland,Carambola,buc,"Legume, fructe, flori",8.99,RON,https://kaufland.media.schwarz/is/image/schwarz/25030358_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700780.RO.3400.0000061654
-kaufland-344043ec3ede929a327f,Kaufland,"Clementine kg
-a nu se consuma coaja",kg,"Legume, fructe, flori",4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2831090000000_RO_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700107.RO.3400.0000059309
-kaufland-b68c4ec7f107110f1d92,Kaufland,Coroniţă deco,buc,"Legume, fructe, flori",29.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00044070.RO.3400.0000059309
-kaufland-06b98073f67029b53e17,Kaufland,Crăciuniţă,buc,"Legume, fructe, flori",15.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5949053905731_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09902171.RO.3400.0000059309
-kaufland-6b43f1b5f853ea1fab3b,Kaufland,Crăciuniţă 12 cm buc,buc,"Legume, fructe, flori",25.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09902121.RO.3400.0000059309
-kaufland-f6e99a11d9a57d5aea0b,Kaufland,Crăciuniţă 14 cm buc,buc,"Legume, fructe, flori",34.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09901471.RO.3400.0000059309
-kaufland-b840c387bcf93fb1d982,Kaufland,Crăciuniță 17 cm buc,buc,"Legume, fructe, flori",54.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5949053906554_RO_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00017878.RO.3400.0000059309
-kaufland-a78756781184a4d0cc31,Kaufland,Craciunita 19 cm buc,buc,"Legume, fructe, flori",65.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00071090_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00071090.RO.3400.0000059309
-kaufland-f2f741317aacccabb0ba,Kaufland,Crăciuniţă deco gentuta,buc,"Legume, fructe, flori",32.99,RON,https://kaufland.media.schwarz/is/image/schwarz/5949053941890_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00084290.RO.3400.0000059309
-kaufland-73bc9c2063e33b246583,Kaufland,Crăciuniță deco vas ceramic,înălţime plantă : 20 cm,"Legume, fructe, flori",38.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00059249_P_174-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00059249.RO.3400.0000059309
-kaufland-de4850ec851cc8968736,Kaufland,"Crăciuniță stem pomisor 10,5 buc",buc,"Legume, fructe, flori",15.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00018323_P_174-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00018323.RO.3400.0000059309
-kaufland-947f833cbb712f1c5217,Kaufland,Granadilla buc,,"Legume, fructe, flori",11.99,RON,https://kaufland.media.schwarz/is/image/schwarz/09701299_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09701299.RO.3400.0000061654
-kaufland-a50fe61a6a27f3535863,Kaufland,"Grapefruit alb kg
-Nerec.consumul cojii",kg,"Legume, fructe, flori",5.49,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700131.RO.3400.0000061654
-kaufland-88fc43547350621a0aad,Kaufland,"Lămâi kg
-Nerec.consumul cojii",kg,"Legume, fructe, flori",5.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700022.RO.3400.0000061654
-kaufland-decb41188e10913553f0,Kaufland,Limes Nerec.consumul cojii,kg,"Legume, fructe, flori",18.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700199.RO.3400.0000061654
-kaufland-2d1019c38194ff1b894b,Kaufland,Litchi,kg,"Legume, fructe, flori",22.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2830850000000_RO_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700304.RO.3400.0000061654
-kaufland-7fd727c3ea72351597e3,Kaufland,"Mere Golden Delicious calitatea I
-kg",kg,"Legume, fructe, flori",3.79,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700096.RO.3400.0000061654
-kaufland-e93620347acad76bf88e,Kaufland,Papaya,buc,"Legume, fructe, flori",12.99,RON,https://kaufland.media.schwarz/is/image/schwarz/09700781_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700781.RO.3400.0000061654
-kaufland-4cd3caa3f30217414193,Kaufland,"Pitahaya calitatea I
-buc",buc,"Legume, fructe, flori",22.49,RON,https://kaufland.media.schwarz/is/image/schwarz/25071504_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09701313.RO.3400.0000061654
-kaufland-38420e5941ee4f51ebf0,Kaufland,"Portocale plasă 2 kg
-Nerec.consumul cojii",plasă 2kg,"Legume, fructe, flori",9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/4000007046304_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700029.RO.3400.0000062348
-kaufland-71f55d67f26a9a656ff6,Kaufland,"Portocale roze 1,5 kg
-Nerec.consumul cojii","1,5 kg","Legume, fructe, flori",11.99,RON,https://kaufland.media.schwarz/is/image/schwarz/00152919_P-1,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00152919.RO.3400.0000061654
-kaufland-f94dc7d2dbccd471dbfc,Kaufland,Roşii,kg,"Legume, fructe, flori",8.89,RON,https://kaufland.media.schwarz/is/image/schwarz/2833280000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09700170.RO.3400.0000059309
-kaufland-a1c3e79855fc536f4a19,Kaufland,"Schlumbergera Decorata 9 cm
-buc",buc,"Legume, fructe, flori",22.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.09902611.RO.3400.0000059309
-kaufland-1aa9b3254dc2e956d538,Kaufland,"Agricola Salam Pizza
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,4.19,RON,https://kaufland.media.schwarz/is/image/schwarz/20836481_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20836481.RO.3400.0000059563
-kaufland-4f638d6bba4853a72606,Kaufland,"Artizal Parizer cu carne de porc
-100g",100g,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,2.89,RON,https://kaufland.media.schwarz/is/image/schwarz/20851116_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20851116.RO.3400.0000059309
-kaufland-4d7251413be6c989d150,Kaufland,"Caroli Salam Cozia
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,4.59,RON,https://kaufland.media.schwarz/is/image/schwarz/20917910_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20917910.RO.3400.0000059563
-kaufland-c6e23210ad481beee7f3,Kaufland,Comtim Amestec de porc,kg,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,11.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2852720000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00133251.RO.3400.0000059309
-kaufland-7d1a6fbf408b0ac0cafc,Kaufland,"Cris-Tim Bacon fiert afumat
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,5.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2805870000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00093482.RO.3400.0000059563
-kaufland-459e6e20e2cae49cab6b,Kaufland,"Cris-Tim Salam rustic
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,3.49,RON,https://kaufland.media.schwarz/is/image/schwarz/2877900000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.01004182.RO.3400.0000059309
-kaufland-de4f74b9291c3e99e11b,Kaufland,"Cris-Tim Șorici
-de porc feliat",100g,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,67.9,RON,https://kaufland.media.schwarz/is/image/schwarz/21006120_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21006120.RO.3400.0000059309
-kaufland-9677b537df01e70802ea,Kaufland,"Diana Jumări boierești
-kg",kg,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,59.9,RON,https://kaufland.media.schwarz/is/image/schwarz/21005243_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.21005243.RO.3400.0000059309
-kaufland-d1476f223493caaddbbf,Kaufland,"Diana Pastramă de porc
-kg",kg,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,42.9,RON,https://kaufland.media.schwarz/is/image/schwarz/20978092_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20978092.RO.3400.0000059563
-kaufland-ea905e29ba210a6501bd,Kaufland,"Diana Slăninuţă afumată
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,5.69,RON,https://kaufland.media.schwarz/is/image/schwarz/2815710000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00064667.RO.3400.0000059563
-kaufland-9ba4fb5714dcc6cf28fc,Kaufland,"Fox Ciolan afumat dezosat
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,4.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2879970000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.01005156.RO.3400.0000059309
-kaufland-a7f7712954ca544ac684,Kaufland,"Fox Salam casa Fox
-vrac",vrac,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,4.49,RON,https://kaufland.media.schwarz/is/image/schwarz/2879640000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.01004542.RO.3400.0000059309
-kaufland-64bb53bc43d157d958c3,Kaufland,"Gusturi Boierești Fâșii piept porc
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,7.49,RON,https://kaufland.media.schwarz/is/image/schwarz/20894692_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20894692.RO.3400.0000059309
-kaufland-8f2668b2099ebd5e543a,Kaufland,"Gusturi Boierești Slanină de Mangalița
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,5.49,RON,https://kaufland.media.schwarz/is/image/schwarz/00148209_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00148209.RO.3400.0000059563
-kaufland-5502b59923f90615c654,Kaufland,"Matache Măcelaru Muşchi ţigănesc
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,4.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00034690.RO.3400.0000059309
-kaufland-4bbe69da518cbc9a659c,Kaufland,"Matache Măcelaru Șuncă din piept de pui
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,5.69,RON,https://kaufland.media.schwarz/is/image/schwarz/20808332_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20808332.RO.3400.0000059309
-kaufland-d865e3c2eb5664f70c56,Kaufland,"Piftie cu rasol de porc afumat
-kg",kg,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,19.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20894688_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20894688.RO.3400.0000059309
-kaufland-43a7876550f86d0b1329,Kaufland,"Polca Pate fin cu ficat de gâscă
-vrac",vrac,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,11.99,RON,,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00093300.RO.3400.0000059810
-kaufland-584fa19f4b1aded1dbec,Kaufland,"Reinert Salam Trapez cu piper negru
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/2803680000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00084430.RO.3400.0000059563
-kaufland-429afe18035b1639a983,Kaufland,"Sabin Jambon de porc
-100gr",100gr,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,4.59,RON,https://kaufland.media.schwarz/is/image/schwarz/20839875_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20839875.RO.3400.0000059309
-kaufland-6ad08a64e323369fc3c5,Kaufland,"Simonini Mortadella di Bologna
-vrac",vrac,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,5.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20797196_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.20797196.RO.3400.0000059563
-kaufland-b1967be49fb618a4a7c3,Kaufland,"Zimbo Mini salam sticks
-vrac",vrac,Masa de Crăciun - mezeluri și specialități vrac  16.12.2026 - 22.12.2026,18.9,RON,https://kaufland.media.schwarz/is/image/schwarz/2846820000000_RO_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-16,2026-12-22,ofertă săptămânală,False,unknown,20261216000000.00115279.RO.3400.0000059810
 kaufland-cac2cd59ab3d67b84097,Kaufland,"Bacardi & Coca Cola Ready to drink
 0,25 l","0,25 l",Mix Băuturi Revelion  21.12.2026 - 27.12.2026,9.99,RON,https://kaufland.media.schwarz/is/image/schwarz/20922090_P,https://www.kaufland.ro/oferte/prezentare-generala-oferte.html,2026-12-21,2026-12-27,ofertă săptămânală,False,unknown,20261221000000.20922090.RO.3400.0000060051
 kaufland-21167afa29356ef4d863,Kaufland,"Stalinskaya Music Cola
