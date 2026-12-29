@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:26:53.290669+00:00",
+  "generated_at": "2026-12-29T14:55:31.606327+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-28T16:26:53.290669+00:00",
+      "checked_at": "2026-12-29T14:55:31.606327+00:00",
       "products": [
         {
           "id": "lidl-11599218",
@@ -128,12 +128,12 @@
         {
           "id": "lidl-11004443",
           "store": "Lidl",
-          "name": "DULANO SELECTION Prosciutto Cotto cu trufe de vară",
+          "name": "DELUXE, PIKOK Prosciutto Cotto cu trufe de vară",
           "price_ron": 12.99,
           "currency": "RON",
           "size": "140 g",
           "image_url": "https://www.lidl.ro/assets/gcp0e07674c83c74761987c91c804d1a2bd.png",
-          "source_url": "https://www.lidl.ro/p/dulano-selection-prosciutto-cotto-cu-trufe-de-vara/p11004443",
+          "source_url": "https://www.lidl.ro/p/deluxe-pikok-prosciutto-cotto-cu-trufe-de-vara/p11004443",
           "valid_from": "2026-12-27",
           "valid_to": "2027-01-03",
           "membership_required": false,
@@ -368,7 +368,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-28T16:26:53.290669+00:00",
+      "checked_at": "2026-12-29T14:55:31.606327+00:00",
       "products": [
         {
           "id": "kaufland-1f99cb4034fdb09bb827",
