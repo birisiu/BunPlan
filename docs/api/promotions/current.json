@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:55:31.606327+00:00",
+  "generated_at": "2026-12-30T14:10:40.733151+00:00",
   "stores": {
     "Lidl": {
-      "checked_at": "2026-12-29T14:55:31.606327+00:00",
+      "checked_at": "2026-12-30T14:10:40.733151+00:00",
       "products": [
         {
           "id": "lidl-11599218",
@@ -105,6 +105,21 @@
           "image_url": "https://www.lidl.ro/assets/gcpf7c434f0a65146d98cf6f50b3b859fbb.png",
           "source_url": "https://www.lidl.ro/p/ananas/p11150912",
           "valid_from": "2026-12-27",
+          "valid_to": "2026-12-31",
+          "membership_required": false,
+          "kind": "Ofertă în magazin",
+          "price_scope": "Regiunea CHIAJNA; disponibilitate în limita stocului"
+        },
+        {
+          "id": "lidl-11029883",
+          "store": "Lidl",
+          "name": "Mango",
+          "price_ron": 5.99,
+          "currency": "RON",
+          "size": "per buc.",
+          "image_url": "https://www.lidl.ro/assets/gcp33da608b8252405aa74498343bbe0d99.png",
+          "source_url": "https://www.lidl.ro/p/mango/p11029883",
+          "valid_from": "2026-12-30",
           "valid_to": "2026-12-31",
           "membership_required": false,
           "kind": "Ofertă în magazin",
@@ -368,7 +383,7 @@
       ]
     },
     "Kaufland": {
-      "checked_at": "2026-12-29T14:55:31.606327+00:00",
+      "checked_at": "2026-12-30T14:10:40.733151+00:00",
       "products": [
         {
           "id": "kaufland-1f99cb4034fdb09bb827",
